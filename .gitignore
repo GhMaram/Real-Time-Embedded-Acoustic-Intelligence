@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# STM32CubeIDE build files
+workspace/
+.metadata/
+**/Debug/
+**/Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+
+# Raw datasets
+dataset/raw/
+*.zip
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+
+# Sensitive information
+.env
+.env.*
+*.key
+
+# VS Code local configuration
+.vscode/
