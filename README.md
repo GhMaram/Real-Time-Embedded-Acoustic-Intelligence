@@ -24,7 +24,7 @@ resources and real-time constraints?
 
 ## 3. Objectives
 
-- Train a lightweight 1D CNN for Human Activity Recognition.
+- Train a lightweight neural network for a selected industrial time-series classification problem.
 - Deploy FP32 and INT8 models on STM32F407.
 - Evaluate the impact of quantization on accuracy.
 - Analyze Flash and RAM consumption.
@@ -170,3 +170,13 @@ Currently under development.
 All experimental results will be based on documented,
 reproducible measurements. No performance improvements
 are claimed before experimental validation.
+
+## 13. Educational Experiments
+
+Before implementing the final research application,
+six educational experiments were conducted to develop
+the required Machine Learning and TinyML fundamentals.
+
+The final industrial application will be selected
+separately based on professional relevance,
+dataset availability and embedded resource constraints.
