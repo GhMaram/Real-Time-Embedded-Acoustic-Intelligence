@@ -387,6 +387,7 @@ before experimental validation on the target device.
 - [Dataset specification](docs/08_acoustic_dataset.md)
 - [System architecture](docs/09_system_architecture.md)
 - [Communication protocol](hmi/protocol/protocol_v1.md)
+- [TouchGFX HMI extension](docs/10_touchgfx_extension.md)
 
 ## Educational Experiments
 
