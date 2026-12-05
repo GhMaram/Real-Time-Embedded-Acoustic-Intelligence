@@ -1,0 +1,86 @@
+{
+    "model": "fp32_cnn_v1.keras",
+    "model_sha256": "13ec7f6fa875bd35a4aa451b38a641f4fb3babe2b36ddb12033016737d7b83bf",
+    "selection_dataset": "validation",
+    "selection_metric": "recording_level_macro_f1",
+    "threshold": 0.4099999999999999,
+    "aggregation": "mean_window_score",
+    "validation_default_metrics": {
+        "samples": 448,
+        "threshold": 0.5,
+        "accuracy": 0.6763392857142857,
+        "balanced_accuracy": 0.6705172413793103,
+        "macro_f1": 0.6211427538302724,
+        "roc_auc": 0.6989655172413795,
+        "normal_precision": 0.3728813559322034,
+        "anomaly_precision": 0.8745387453874539,
+        "normal_recall": 0.66,
+        "anomaly_recall": 0.6810344827586207,
+        "normal_f1": 0.47653429602888087,
+        "anomaly_f1": 0.7657512116316639,
+        "normal_support": 100,
+        "anomaly_support": 348,
+        "confusion_matrix": [
+            [
+                66,
+                34
+            ],
+            [
+                111,
+                237
+            ]
+        ]
+    },
+    "validation_recording_metrics": {
+        "samples": 448,
+        "threshold": 0.4099999999999999,
+        "accuracy": 0.7366071428571429,
+        "balanced_accuracy": 0.6416091954022989,
+        "macro_f1": 0.6354408032660267,
+        "roc_auc": 0.6989655172413795,
+        "normal_precision": 0.41964285714285715,
+        "anomaly_precision": 0.8422619047619048,
+        "normal_recall": 0.47,
+        "anomaly_recall": 0.8132183908045977,
+        "normal_f1": 0.44339622641509435,
+        "anomaly_f1": 0.827485380116959,
+        "normal_support": 100,
+        "anomaly_support": 348,
+        "confusion_matrix": [
+            [
+                47,
+                53
+            ],
+            [
+                65,
+                283
+            ]
+        ]
+    },
+    "validation_window_metrics": {
+        "samples": 4480,
+        "threshold": 0.4099999999999999,
+        "accuracy": 0.6709821428571429,
+        "balanced_accuracy": 0.5933103448275863,
+        "macro_f1": 0.5783300554264259,
+        "roc_auc": 0.6482968390804598,
+        "normal_precision": 0.3282608695652174,
+        "anomaly_precision": 0.8235483870967742,
+        "normal_recall": 0.453,
+        "anomaly_recall": 0.7336206896551725,
+        "normal_f1": 0.380672268907563,
+        "anomaly_f1": 0.7759878419452888,
+        "normal_support": 1000,
+        "anomaly_support": 3480,
+        "confusion_matrix": [
+            [
+                453,
+                547
+            ],
+            [
+                927,
+                2553
+            ]
+        ]
+    }
+}

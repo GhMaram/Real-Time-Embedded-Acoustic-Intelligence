@@ -1,0 +1,65 @@
+{
+    "model": "fp32_cnn_v1.keras",
+    "model_sha256": "13ec7f6fa875bd35a4aa451b38a641f4fb3babe2b36ddb12033016737d7b83bf",
+    "precision": "FP32",
+    "test_machine": "06",
+    "threshold": 0.4099999999999999,
+    "window_metrics": {
+        "samples": 4610,
+        "threshold": 0.4099999999999999,
+        "accuracy": 0.5997830802603037,
+        "balanced_accuracy": 0.47622991689750693,
+        "macro_f1": 0.4747809063042038,
+        "roc_auc": 0.5048329639889197,
+        "normal_precision": 0.18956649522409993,
+        "anomaly_precision": 0.7716220375500153,
+        "normal_recall": 0.258,
+        "anomaly_recall": 0.6944598337950139,
+        "normal_f1": 0.21855146124523506,
+        "anomaly_f1": 0.7310103513631725,
+        "normal_support": 1000,
+        "anomaly_support": 3610,
+        "confusion_matrix": [
+            [
+                258,
+                742
+            ],
+            [
+                1103,
+                2507
+            ]
+        ]
+    },
+    "recording_metrics": {
+        "samples": 461,
+        "threshold": 0.4099999999999999,
+        "accuracy": 0.613882863340564,
+        "balanced_accuracy": 0.47149584487534624,
+        "macro_f1": 0.4719562419562419,
+        "roc_auc": 0.4988088642659281,
+        "normal_precision": 0.18032786885245902,
+        "anomaly_precision": 0.7699115044247787,
+        "normal_recall": 0.22,
+        "anomaly_recall": 0.7229916897506925,
+        "normal_f1": 0.1981981981981982,
+        "anomaly_f1": 0.7457142857142857,
+        "normal_support": 100,
+        "anomaly_support": 361,
+        "confusion_matrix": [
+            [
+                22,
+                78
+            ],
+            [
+                100,
+                261
+            ]
+        ]
+    },
+    "targets": {
+        "macro_f1_at_least_85_pct": false,
+        "anomaly_recall_at_least_80_pct": false,
+        "normal_recall_at_least_80_pct": false
+    },
+    "hardware_validated": false
+}
