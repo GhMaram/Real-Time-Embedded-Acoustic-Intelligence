@@ -1,0 +1,31 @@
+{
+    "dataset": "DCASE 2020 Task 2 - fan",
+    "method": "Supervised custom split",
+    "source_subset": "development/test",
+    "sample_rate": 16000,
+    "total_recordings": 1875,
+    "machine_split": {
+        "00": "train",
+        "02": "train",
+        "04": "validation",
+        "06": "test"
+    },
+    "class_mapping": {
+        "normal": 0,
+        "anomaly": 1
+    },
+    "counts": {
+        "train": {
+            "normal": 200,
+            "anomaly": 766
+        },
+        "validation": {
+            "normal": 100,
+            "anomaly": 348
+        },
+        "test": {
+            "normal": 100,
+            "anomaly": 361
+        }
+    }
+}

@@ -32,5 +32,22 @@ Thumbs.db
 .env.*
 *.key
 
+# Acoustic datasets and generated feature arrays
+dataset/raw/
+dataset/processed/
+*.wav
+*.npy
+*.npz
+
+# TouchGFX simulator build files
+hmi/**/build/
+hmi/**/Debug/
+hmi/**/Release/
+hmi/**/simulator/gcc/build/
+
+# Python cache
+__pycache__/
+*.pyc
+
 # VS Code local configuration
 .vscode/
