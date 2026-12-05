@@ -8,7 +8,7 @@
 ![AI](https://img.shields.io/badge/AI-TinyML-purple)
 ![HMI](https://img.shields.io/badge/HMI-TouchGFX-red)
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
-![Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20Python-lightgrey)
+![Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20Python-yellow)
 
 ## Overview
 
