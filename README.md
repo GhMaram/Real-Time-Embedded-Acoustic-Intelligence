@@ -4,10 +4,10 @@
 
 ![Status](https://img.shields.io/badge/Status-In_Development-orange)
 ![Platform](https://img.shields.io/badge/Platform-STM32F407-blue)
-![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-pink)
+![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-brown)
 ![AI](https://img.shields.io/badge/AI-TinyML-purple)
-![HMI](https://img.shields.io/badge/HMI-TouchGFX-red)
-![Python](https://img.shields.io/badge/Python-3.13-green)
+![HMI](https://img.shields.io/badge/HMI-TouchGFX-green)
+![Python](https://img.shields.io/badge/Python-3.13-red)
 ![Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20Python-yellow)
 
 ## Overview
