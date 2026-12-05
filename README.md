@@ -180,3 +180,93 @@ the required Machine Learning and TinyML fundamentals.
 The final industrial application will be selected
 separately based on professional relevance,
 dataset availability and embedded resource constraints.
+
+# AcousticSense RT
+
+### Real-Time and Resource-Aware Embedded Acoustic AI
+
+Industrial acoustic anomaly detection using
+TinyML on STM32F407 and FreeRTOS.
+
+## Overview
+
+AcousticSense RT investigates the trade-offs between
+classification performance, memory consumption
+and real-time execution of embedded AI models.
+
+The system analyzes recorded industrial machine
+sounds using acoustic feature extraction and
+a lightweight neural network.
+
+FP32 and INT8 implementations will be evaluated
+under controlled real-time operating conditions.
+
+## Research Focus
+
+- Industrial acoustic anomaly classification
+- Digital signal processing
+- Lightweight convolutional neural networks
+- FP32 versus INT8 quantization
+- STM32 embedded inference
+- FreeRTOS scheduling
+- Memory and execution-time benchmarking
+- Deadline and workload analysis
+
+## Technologies
+
+- STM32F407VGT6
+- FreeRTOS
+- Embedded C
+- Python
+- TensorFlow and Keras
+- STM32Cube AI Studio
+- STM32CubeIDE
+- CMSIS-DSP
+- NumPy, SciPy and Matplotlib
+- Git and GitHub
+
+## Educational Experiments
+
+The repository also contains preliminary learning
+experiments covering machine learning, neural
+networks, CNN architectures and model evaluation.
+
+These experiments are independent of the final
+industrial acoustic monitoring application.
+
+## Project Status
+
+Work in progress.
+
+- [x] Development environment preparation
+- [x] Machine Learning and TinyML learning phase
+- [x] Industrial application selection
+- [ ] Acoustic dataset preparation
+- [ ] FP32 model development
+- [ ] INT8 quantization
+- [ ] STM32 deployment
+- [ ] FreeRTOS integration
+- [ ] Hardware benchmarking
+- [ ] Final technical documentation
+
+## Dataset
+
+DCASE 2020 Task 2 Development Dataset.
+
+https://zenodo.org/records/3678171
+
+Dataset license: CC BY-NC-SA 4.0.
+
+Raw datasets are not distributed in this repository.
+
+## Results
+
+Experimental results will be added after
+implementation and validation.
+
+No hardware performance results are claimed
+before measurements are performed.
+
+## Target Completion
+
+December 31, 2026.
