@@ -1,0 +1,169 @@
+{
+    "project": "AcousticSense RT",
+    "evaluation_platform": "PC TFLite runtime",
+    "source_model_sha256": "13ec7f6fa875bd35a4aa451b38a641f4fb3babe2b36ddb12033016737d7b83bf",
+    "fp32_sha256": "b628a952c8a9751cd2d8ba12053517cdacb60aee3faf79c6b3dc93fd6f8840bb",
+    "int8_sha256": "d737deb6039f27c3b7c71accddf46579419d442be03355f4cc21e19a65c7694c",
+    "test_machine": "06",
+    "test_windows": 4610,
+    "test_recordings": 461,
+    "decision_threshold": 0.4099999999999999,
+    "recording_aggregation": "mean_window_score",
+    "fp32": {
+        "file_bytes": 29472,
+        "window_metrics": {
+            "samples": 4610,
+            "accuracy": 0.5997830802603037,
+            "balanced_accuracy": 0.47622991689750693,
+            "macro_f1": 0.4747809063042038,
+            "roc_auc": 0.5048329639889197,
+            "normal_precision": 0.18956649522409993,
+            "anomaly_precision": 0.7716220375500153,
+            "normal_recall": 0.258,
+            "anomaly_recall": 0.6944598337950139,
+            "normal_f1": 0.21855146124523506,
+            "anomaly_f1": 0.7310103513631725,
+            "normal_support": 1000,
+            "anomaly_support": 3610,
+            "confusion_matrix": [
+                [
+                    258,
+                    742
+                ],
+                [
+                    1103,
+                    2507
+                ]
+            ]
+        },
+        "recording_metrics": {
+            "samples": 461,
+            "accuracy": 0.613882863340564,
+            "balanced_accuracy": 0.47149584487534624,
+            "macro_f1": 0.4719562419562419,
+            "roc_auc": 0.4988088642659281,
+            "normal_precision": 0.18032786885245902,
+            "anomaly_precision": 0.7699115044247787,
+            "normal_recall": 0.22,
+            "anomaly_recall": 0.7229916897506925,
+            "normal_f1": 0.1981981981981982,
+            "anomaly_f1": 0.7457142857142857,
+            "normal_support": 100,
+            "anomaly_support": 361,
+            "confusion_matrix": [
+                [
+                    22,
+                    78
+                ],
+                [
+                    100,
+                    261
+                ]
+            ]
+        }
+    },
+    "int8": {
+        "file_bytes": 13576,
+        "window_metrics": {
+            "samples": 4610,
+            "accuracy": 0.5969631236442516,
+            "balanced_accuracy": 0.4758753462603878,
+            "macro_f1": 0.4741331655545675,
+            "roc_auc": 0.504646675900277,
+            "normal_precision": 0.18958031837916064,
+            "anomaly_precision": 0.7713754646840149,
+            "normal_recall": 0.262,
+            "anomaly_recall": 0.6897506925207756,
+            "normal_f1": 0.21998320738874896,
+            "anomaly_f1": 0.7282831237203861,
+            "normal_support": 1000,
+            "anomaly_support": 3610,
+            "confusion_matrix": [
+                [
+                    262,
+                    738
+                ],
+                [
+                    1120,
+                    2490
+                ]
+            ]
+        },
+        "recording_metrics": {
+            "samples": 461,
+            "accuracy": 0.6117136659436009,
+            "balanced_accuracy": 0.4701108033240997,
+            "macro_f1": 0.4706146512955728,
+            "roc_auc": 0.49781163434903053,
+            "normal_precision": 0.17886178861788618,
+            "anomaly_precision": 0.7692307692307693,
+            "normal_recall": 0.22,
+            "anomaly_recall": 0.7202216066481995,
+            "normal_f1": 0.19730941704035873,
+            "anomaly_f1": 0.7439198855507868,
+            "normal_support": 100,
+            "anomaly_support": 361,
+            "confusion_matrix": [
+                [
+                    22,
+                    78
+                ],
+                [
+                    101,
+                    260
+                ]
+            ]
+        },
+        "input_clipping_pct": 4.445076633121155e-05
+    },
+    "comparison": {
+        "file_size_reduction_pct": 53.93593919652552,
+        "compression_ratio": 2.1708898055391868,
+        "recording_metric_delta_pp": {
+            "accuracy": -0.2169197396963085,
+            "balanced_accuracy": -0.13850415512465242,
+            "macro_f1": -0.1341590660669134,
+            "normal_recall": 0.0,
+            "anomaly_recall": -0.27700831024930483,
+            "roc_auc": -0.09972299168975463
+        },
+        "window_metric_delta_pp": {
+            "accuracy": -0.2819956616052055,
+            "balanced_accuracy": -0.03545706371191337,
+            "macro_f1": -0.06477407496362497,
+            "normal_recall": 0.40000000000000036,
+            "anomaly_recall": -0.4709141274238271,
+            "roc_auc": -0.01862880886427387
+        },
+        "recording_f1_drop_pp": 0.1341590660669134,
+        "window_score_error": {
+            "mean_absolute_error": 0.005058178678154945,
+            "maximum_absolute_error": 0.04689294099807739,
+            "p95_absolute_error": 0.014058989472687244,
+            "decision_agreement_pct": 99.19739696312364,
+            "changed_decisions": 37
+        },
+        "recording_score_error": {
+            "mean_absolute_error": 0.0028487653173546673,
+            "maximum_absolute_error": 0.012067273259162903,
+            "p95_absolute_error": 0.007918821275234245,
+            "decision_agreement_pct": 99.78308026030369,
+            "changed_decisions": 1
+        },
+        "keras_to_fp32_recording_delta_pp": {
+            "accuracy": 0.0,
+            "balanced_accuracy": 0.0,
+            "macro_f1": 0.0,
+            "normal_recall": 0.0,
+            "anomaly_recall": 0.0,
+            "roc_auc": 0.0
+        }
+    },
+    "targets": {
+        "fp32_recording_macro_f1_ge_85_pct": false,
+        "int8_f1_drop_le_3_pp": true,
+        "int8_anomaly_recall_ge_80_pct": false,
+        "int8_normal_recall_ge_80_pct": false
+    },
+    "hardware_validated": false
+}
