@@ -1,0 +1,106 @@
+{
+    "model": "AcousticSense_RT_CNN_V1",
+    "input_shape": [
+        61,
+        32
+    ],
+    "output_classes": 2,
+    "total_parameters": 6154,
+    "weight_parameters": 6080,
+    "bias_parameters": 74,
+    "fp32_parameter_bytes": 24616,
+    "estimated_int8_parameter_bytes": 6376,
+    "estimated_parameter_reduction_pct": 74.1,
+    "estimated_conv_dense_macs": 225344,
+    "layers": [
+        {
+            "name": "acoustic_input",
+            "type": "InputLayer",
+            "output_shape": [
+                null,
+                61,
+                32
+            ],
+            "parameters": 0
+        },
+        {
+            "name": "conv1",
+            "type": "Conv1D",
+            "output_shape": [
+                null,
+                61,
+                16
+            ],
+            "parameters": 2576,
+            "macs": 156160
+        },
+        {
+            "name": "pool1",
+            "type": "MaxPooling1D",
+            "output_shape": [
+                null,
+                30,
+                16
+            ],
+            "parameters": 0
+        },
+        {
+            "name": "conv2",
+            "type": "Conv1D",
+            "output_shape": [
+                null,
+                30,
+                24
+            ],
+            "parameters": 1176,
+            "macs": 34560
+        },
+        {
+            "name": "pool2",
+            "type": "MaxPooling1D",
+            "output_shape": [
+                null,
+                15,
+                24
+            ],
+            "parameters": 0
+        },
+        {
+            "name": "conv3",
+            "type": "Conv1D",
+            "output_shape": [
+                null,
+                15,
+                32
+            ],
+            "parameters": 2336,
+            "macs": 34560
+        },
+        {
+            "name": "global_average_pool",
+            "type": "GlobalAveragePooling1D",
+            "output_shape": [
+                null,
+                32
+            ],
+            "parameters": 0
+        },
+        {
+            "name": "classification",
+            "type": "Dense",
+            "output_shape": [
+                null,
+                2
+            ],
+            "parameters": 66,
+            "macs": 64
+        }
+    ],
+    "training_input_shape": [
+        9660,
+        61,
+        32
+    ],
+    "forward_pass_test": "PASSED",
+    "model_trained": false
+}

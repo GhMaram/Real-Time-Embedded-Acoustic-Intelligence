@@ -1,0 +1,60 @@
+{
+  "feature_shape": [
+    61,
+    32
+  ],
+  "dtype": "float32",
+  "feature_definition": "HTK Mel, peak triangular filters, periodic Hann, unpadded FFT, 10*log10(max(power, 1e-10))",
+  "fft_power_scale": "sum(Hann squared); no one-sided doubling",
+  "normalization": "Per Mel band using training data only",
+  "normalization_std_floor": 1e-06,
+  "splits": {
+    "train": {
+      "machines": [
+        "00",
+        "02"
+      ],
+      "recordings": 966,
+      "windows": 9660,
+      "normal_windows": 2000,
+      "anomaly_windows": 7660,
+      "X_shape": [
+        9660,
+        61,
+        32
+      ],
+      "file_bytes": 77358276
+    },
+    "validation": {
+      "machines": [
+        "04"
+      ],
+      "recordings": 448,
+      "windows": 4480,
+      "normal_windows": 1000,
+      "anomaly_windows": 3480,
+      "X_shape": [
+        4480,
+        61,
+        32
+      ],
+      "file_bytes": 35876836
+    },
+    "test": {
+      "machines": [
+        "06"
+      ],
+      "recordings": 461,
+      "windows": 4610,
+      "normal_windows": 1000,
+      "anomaly_windows": 3610,
+      "X_shape": [
+        4610,
+        61,
+        32
+      ],
+      "file_bytes": 36917876
+    }
+  },
+  "total_windows": 18750
+}

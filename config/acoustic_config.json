@@ -1,0 +1,56 @@
+{
+    "project": "AcousticSense RT",
+    "target_mcu": "STM32F407VGT6",
+    "dataset": "DCASE 2020 Task 2 - fan",
+    "seed": 42,
+
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "window_seconds": 1.0,
+        "window_samples": 16000,
+        "window_hop_samples": 16000
+    },
+
+    "features": {
+        "type": "log_mel",
+        "n_fft": 512,
+        "hop_length": 256,
+        "n_mels": 32,
+        "fmin": 0,
+        "fmax": 8000,
+        "window": "hann",
+        "center": false,
+        "input_shape": [61, 32]
+    },
+
+    "classes": {
+        "normal": 0,
+        "anomaly": 1
+    },
+
+    "machine_split": {
+        "00": "train",
+        "02": "train",
+        "04": "validation",
+        "06": "test"
+    },
+
+    "embedded": {
+        "monitoring_period_ms": 1000,
+        "initial_deadline_ms": 100,
+        "clock_target_hz": 168000000,
+        "flash_budget_bytes": 786432,
+        "sram_budget_bytes": 98304
+    },
+
+    "hmi": {
+        "framework": "TouchGFX",
+        "platform": "PC Simulator",
+        "width": 800,
+        "height": 480,
+        "transport": "Serial",
+        "protocol": "NDJSON",
+        "refresh_hz": 5
+    }
+}
