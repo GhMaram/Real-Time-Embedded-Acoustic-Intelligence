@@ -1,0 +1,70 @@
+{
+    "model": "AcousticSense_RT_CNN_V1",
+    "precision": "FP32",
+    "parameters": 6154,
+    "input_shape": [
+        61,
+        32
+    ],
+    "seed": 42,
+    "training_windows": 9660,
+    "validation_windows": 4480,
+    "class_weights": {
+        "0": 2.415,
+        "1": 0.6305483028720626
+    },
+    "batch_size": 64,
+    "initial_learning_rate": 0.001,
+    "epochs_executed": 10,
+    "best_epoch": 4,
+    "training_seconds": 10.91,
+    "selection_metric": "validation_recording_macro_f1",
+    "decision_threshold": 0.5,
+    "validation_window_metrics": {
+        "accuracy": 0.6229910714285715,
+        "balanced_accuracy": 0.6090977011494253,
+        "macro_f1": 0.5660356506273618,
+        "normal_precision": 0.31448572967151317,
+        "anomaly_precision": 0.8414029736942432,
+        "normal_recall": 0.584,
+        "anomaly_recall": 0.6341954022988506,
+        "normal_f1": 0.4088204410220511,
+        "anomaly_f1": 0.7232508602326725,
+        "confusion_matrix": [
+            [
+                584,
+                416
+            ],
+            [
+                1273,
+                2207
+            ]
+        ]
+    },
+    "validation_recording_metrics": {
+        "accuracy": 0.6763392857142857,
+        "balanced_accuracy": 0.6705172413793103,
+        "macro_f1": 0.6211427538302724,
+        "normal_precision": 0.3728813559322034,
+        "anomaly_precision": 0.8745387453874539,
+        "normal_recall": 0.66,
+        "anomaly_recall": 0.6810344827586207,
+        "normal_f1": 0.47653429602888087,
+        "anomaly_f1": 0.7657512116316639,
+        "confusion_matrix": [
+            [
+                66,
+                34
+            ],
+            [
+                111,
+                237
+            ]
+        ],
+        "recordings": 448
+    },
+    "model_file_bytes": 114623,
+    "save_reload_validation": "PASSED",
+    "independent_test_evaluated": false,
+    "hardware_validated": false
+}
