@@ -45,6 +45,24 @@ hmi/**/Debug/
 hmi/**/Release/
 hmi/**/simulator/gcc/build/
 
+# TouchGFX temporary build files
+hmi/**/build/
+hmi/**/Debug/
+hmi/**/Release/
+hmi/**/.vs/
+hmi/**/*.user
+hmi/**/*.log
+hmi/**/*.exe
+hmi/**/*.o
+hmi/**/*.d
+
+# TouchGFX external framework and generated files
+hmi/AcousticSense_RT_HMI/touchgfx/
+hmi/AcousticSense_RT_HMI/generated/
+hmi/**/backup/
+hmi/**/*.bak
+hmi/**/*.zip
+
 # Python cache
 __pycache__/
 *.pyc

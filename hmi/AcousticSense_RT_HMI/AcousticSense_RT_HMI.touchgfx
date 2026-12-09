@@ -1,0 +1,4403 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Overview",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "backgroundBox",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 16,
+              "Green": 18,
+              "Blue": 30
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "navigationBox",
+            "X": 16,
+            "Y": 60,
+            "Width": 768,
+            "Height": 44,
+            "Color": {
+              "Red": 41,
+              "Green": 35,
+              "Blue": 68
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appTitle",
+            "X": 10,
+            "Y": 10,
+            "Width": 440,
+            "Height": 28,
+            "TextId": "__SingleUse_ZW47",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appSubtitle",
+            "X": 16,
+            "Y": 38,
+            "Width": 440,
+            "Height": 20,
+            "TextId": "__SingleUse_52KH",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnOverview",
+            "X": 16,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_8FRP",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 187,
+                  "Green": 167,
+                  "Blue": 239
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnModels",
+            "X": 208,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_3FUG",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 187,
+                  "Green": 167,
+                  "Blue": 239
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnRealtime",
+            "X": 400,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_EEV1",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 187,
+                  "Green": 167,
+                  "Blue": 239
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnControl",
+            "X": 592,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_MSER",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 187,
+                  "Green": 167,
+                  "Blue": 239
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "simulationIndicator",
+            "X": 592,
+            "Y": 16,
+            "Width": 192,
+            "Height": 32,
+            "Color": {
+              "Red": 51,
+              "Green": 43,
+              "Blue": 37
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "simulationText",
+            "X": 592,
+            "Y": 22,
+            "Width": 192,
+            "Height": 20,
+            "TextId": "__SingleUse_FYMZ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 224,
+              "Green": 181,
+              "Blue": 104
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "statusCard",
+            "X": 16,
+            "Y": 120,
+            "Width": 248,
+            "Height": 100,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "scoreCard",
+            "X": 276,
+            "Y": 120,
+            "Width": 248,
+            "Height": 100,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "modelCard",
+            "X": 536,
+            "Y": 120,
+            "Width": 248,
+            "Height": 100,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "statusTitle",
+            "X": 28,
+            "Y": 132,
+            "Width": 224,
+            "Height": 22,
+            "TextId": "__SingleUse_X9LA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scoreTitle",
+            "X": 288,
+            "Y": 132,
+            "Width": 224,
+            "Height": 22,
+            "TextId": "__SingleUse_QO8E",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "modelTitle",
+            "X": 548,
+            "Y": 132,
+            "Width": 224,
+            "Height": 22,
+            "TextId": "__SingleUse_B9WH",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "statusValue",
+            "X": 28,
+            "Y": 163,
+            "Width": 224,
+            "Height": 40,
+            "TextId": "__SingleUse_W2NF",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 117,
+              "Green": 188,
+              "Blue": 160
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_L56S",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "scoreValue",
+            "X": 288,
+            "Y": 163,
+            "Width": 224,
+            "Height": 40,
+            "TextId": "__SingleUse_97JN",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 232,
+              "Green": 180,
+              "Blue": 217
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_VXDH",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "modelValue",
+            "X": 548,
+            "Y": 163,
+            "Width": 224,
+            "Height": 40,
+            "TextId": "__SingleUse_XVXR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 87,
+              "Green": 199,
+              "Blue": 249
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_P07I",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "historyCard",
+            "X": 16,
+            "Y": 232,
+            "Width": 500,
+            "Height": 208,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "historyTitle",
+            "X": 28,
+            "Y": 244,
+            "Width": 476,
+            "Height": 24,
+            "TextId": "__SingleUse_R16S",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "historySubtitle",
+            "X": 28,
+            "Y": 270,
+            "Width": 476,
+            "Height": 18,
+            "TextId": "__SingleUse_Z6L2",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "anomalyGraph",
+            "X": 28,
+            "Y": 294,
+            "Width": 476,
+            "Height": 134,
+            "DataSeed": -1923798292,
+            "NumberOfValues": 60,
+            "MaxY": 100.0,
+            "Precision": "0.1",
+            "LastIndex": 59,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 8,
+            "LabelSizeBottom": 22,
+            "LabelSizeLeft": 40,
+            "LabelSizeRight": 16,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ],
+            "XAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 69,
+                "Green": 64,
+                "Blue": 95
+              },
+              "Interval": 10.0,
+              "LineWidth": 1
+            },
+            "YAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 69,
+                "Green": 64,
+                "Blue": 95
+              },
+              "Interval": 25.0,
+              "LineWidth": 1
+            },
+            "XAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "TextId": "__SingleUse_JF0T",
+              "TextRotation": "0",
+              "Position": "Bottom"
+            },
+            "YAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 25.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "TextId": "__SingleUse_B0FS",
+              "TextRotation": "0",
+              "Position": "Left"
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "realtimeCard",
+            "X": 528,
+            "Y": 232,
+            "Width": 256,
+            "Height": 208,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "realtimeTitle",
+            "X": 540,
+            "Y": 244,
+            "Width": 232,
+            "Height": 24,
+            "TextId": "__SingleUse_EOT2",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "latencyLabel",
+            "X": 540,
+            "Y": 288,
+            "Width": 140,
+            "Height": 20,
+            "TextId": "__SingleUse_22EJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "cpuLabel",
+            "X": 540,
+            "Y": 340,
+            "Width": 140,
+            "Height": 20,
+            "TextId": "__SingleUse_99Q1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "deadlineLabel",
+            "X": 540,
+            "Y": 392,
+            "Width": 140,
+            "Height": 20,
+            "TextId": "__SingleUse_XLLY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "latencyValue",
+            "X": 680,
+            "Y": 284,
+            "Width": 92,
+            "Height": 28,
+            "TextId": "__SingleUse_1ECT",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 242,
+              "Green": 169,
+              "Blue": 140
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_CMFH",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "cpuValue",
+            "X": 680,
+            "Y": 336,
+            "Width": 92,
+            "Height": 28,
+            "TextId": "__SingleUse_IHBG",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 235,
+              "Green": 221,
+              "Blue": 187
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_5OKY",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "deadlineValue",
+            "X": 680,
+            "Y": 388,
+            "Width": 92,
+            "Height": 28,
+            "TextId": "__SingleUse_VJW4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 79,
+              "Green": 208,
+              "Blue": 138
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_OS7P",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "separator1",
+            "X": 540,
+            "Y": 322,
+            "Width": 232,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "separator2",
+            "X": 540,
+            "Y": 374,
+            "Width": 232,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerInfo",
+            "X": 16,
+            "Y": 452,
+            "Width": 500,
+            "Height": 20,
+            "TextId": "__SingleUse_98SN",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerStatus",
+            "X": 584,
+            "Y": 452,
+            "Width": 200,
+            "Height": 20,
+            "TextId": "__SingleUse_FVFF",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 254,
+              "Green": 154,
+              "Blue": 255
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "overviewToModels",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnModels"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "AIModels"
+            }
+          },
+          {
+            "InteractionName": "overviewToRealtime",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnRealtime"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Realtime"
+            }
+          },
+          {
+            "InteractionName": "overviewToControl",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnControl"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Control"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "AIModels",
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "backgroundBox",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 16,
+              "Green": 18,
+              "Blue": 30
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "navigationBox",
+            "X": 16,
+            "Y": 60,
+            "Width": 768,
+            "Height": 44,
+            "Color": {
+              "Red": 41,
+              "Green": 35,
+              "Blue": 68
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appTitle",
+            "X": 16,
+            "Y": 10,
+            "Width": 440,
+            "Height": 28,
+            "TextId": "__SingleUse_70BA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appSubtitle",
+            "X": 16,
+            "Y": 38,
+            "Width": 440,
+            "Height": 20,
+            "TextId": "__SingleUse_USH3",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnOverview",
+            "X": 16,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_UGNK",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnModels",
+            "X": 208,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_F65N",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnRealtime",
+            "X": 400,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_K9PX",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnControl",
+            "X": 592,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_T30P",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "activeTabIndicator",
+            "X": 208,
+            "Y": 101,
+            "Width": 192,
+            "Height": 3,
+            "Color": {
+              "Red": 232,
+              "Green": 180,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "simulationIndicator",
+            "X": 592,
+            "Y": 16,
+            "Width": 192,
+            "Height": 32,
+            "Color": {
+              "Red": 51,
+              "Green": 43,
+              "Blue": 37
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "simulationText",
+            "X": 592,
+            "Y": 22,
+            "Width": 192,
+            "Height": 20,
+            "TextId": "__SingleUse_JUBX",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 224,
+              "Green": 181,
+              "Blue": 104
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "fp32Card",
+            "X": 16,
+            "Y": 120,
+            "Width": 378,
+            "Height": 178,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "int8Card",
+            "X": 406,
+            "Y": 120,
+            "Width": 378,
+            "Height": 178,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "fp32Accent",
+            "X": 16,
+            "Y": 120,
+            "Width": 378,
+            "Height": 3,
+            "Color": {
+              "Red": 249,
+              "Green": 175,
+              "Blue": 175
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "int8Accent",
+            "X": 406,
+            "Y": 120,
+            "Width": 378,
+            "Height": 3,
+            "Color": {
+              "Red": 87,
+              "Green": 199,
+              "Blue": 212
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32Title",
+            "X": 28,
+            "Y": 132,
+            "Width": 354,
+            "Height": 20,
+            "TextId": "__SingleUse_881H",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 249,
+              "Green": 175,
+              "Blue": 175
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8Title",
+            "X": 418,
+            "Y": 132,
+            "Width": 354,
+            "Height": 24,
+            "TextId": "__SingleUse_UVF3",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 87,
+              "Green": 199,
+              "Blue": 212
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32Subtitle",
+            "X": 28,
+            "Y": 158,
+            "Width": 354,
+            "Height": 18,
+            "TextId": "__SingleUse_6SF8",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8Subtitle",
+            "X": 418,
+            "Y": 158,
+            "Width": 354,
+            "Height": 18,
+            "TextId": "__SingleUse_SUHQ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32FlashLabel",
+            "X": 28,
+            "Y": 184,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_UHFM",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32RamLabel",
+            "X": 28,
+            "Y": 211,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_6XLV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32MaccLabel",
+            "X": 28,
+            "Y": 238,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_455E",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32WeightsLabel",
+            "X": 28,
+            "Y": 265,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_S0PO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8FlashLabel",
+            "X": 418,
+            "Y": 184,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_MYLA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8RamLabel",
+            "X": 418,
+            "Y": 211,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_PR0B",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8MaccLabel",
+            "X": 418,
+            "Y": 238,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_711A",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "Width": 64,
+            "Height": 17,
+            "TextId": "__SingleUse_YPU7",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8WeightsLabel",
+            "X": 418,
+            "Y": 265,
+            "Width": 230,
+            "Height": 20,
+            "TextId": "__SingleUse_C4E0",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32FlashValue",
+            "X": 270,
+            "Y": 180,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_CDBD",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 249,
+              "Green": 175,
+              "Blue": 175
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32RamValue",
+            "X": 270,
+            "Y": 209,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_5PYP",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 249,
+              "Green": 175,
+              "Blue": 175
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32MaccValue",
+            "X": 270,
+            "Y": 236,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_3WQ0",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 249,
+              "Green": 175,
+              "Blue": 175
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "fp32WeightsValue",
+            "X": 270,
+            "Y": 263,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_APOV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 249,
+              "Green": 175,
+              "Blue": 175
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8FlashValue",
+            "X": 660,
+            "Y": 182,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_Q3AC",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 87,
+              "Green": 199,
+              "Blue": 212
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8RamValue",
+            "X": 660,
+            "Y": 209,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_5CVO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 87,
+              "Green": 199,
+              "Blue": 212
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8MaccValue",
+            "X": 660,
+            "Y": 236,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_IV1I",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 87,
+              "Green": 199,
+              "Blue": 212
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "int8WeightsValue",
+            "X": 660,
+            "Y": 263,
+            "Width": 112,
+            "Height": 24,
+            "TextId": "__SingleUse_3VZ6",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 87,
+              "Green": 199,
+              "Blue": 212
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "FP32separator1",
+            "X": 28,
+            "Y": 205,
+            "Width": 354,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "FP32separator2",
+            "X": 28,
+            "Y": 232,
+            "Width": 354,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "FP32separator3",
+            "X": 28,
+            "Y": 259,
+            "Width": 354,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "INT8separator1",
+            "X": 418,
+            "Y": 205,
+            "Width": 354,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "INT8separator2",
+            "X": 418,
+            "Y": 232,
+            "Width": 354,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "INT8separator3",
+            "X": 418,
+            "Y": 259,
+            "Width": 354,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "benefitsCard",
+            "X": 16,
+            "Y": 310,
+            "Width": 768,
+            "Height": 130,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "benefitsTitle",
+            "X": 28,
+            "Y": 320,
+            "Width": 744,
+            "Height": 24,
+            "TextId": "__SingleUse_HENT",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "weightsReductionLabel",
+            "X": 28,
+            "Y": 350,
+            "Width": 228,
+            "Height": 20,
+            "TextId": "__SingleUse_C6D2",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "flashReductionLabel",
+            "X": 280,
+            "Y": 350,
+            "Width": 228,
+            "Height": 20,
+            "TextId": "__SingleUse_QVXW",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "ramReductionLabel",
+            "X": 532,
+            "Y": 350,
+            "Width": 228,
+            "Height": 20,
+            "TextId": "__SingleUse_MJ1I",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "weightsReductionValue",
+            "X": 28,
+            "Y": 374,
+            "Width": 228,
+            "Height": 32,
+            "TextId": "__SingleUse_NSND",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 142,
+              "Green": 208,
+              "Blue": 129
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "flashReductionValue",
+            "X": 280,
+            "Y": 374,
+            "Width": 228,
+            "Height": 32,
+            "TextId": "__SingleUse_8USB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 215,
+              "Blue": 110
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "ramReductionValue",
+            "X": 532,
+            "Y": 374,
+            "Width": 228,
+            "Height": 32,
+            "TextId": "__SingleUse_0G8F",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 112,
+              "Green": 187,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "weightsBarBg",
+            "X": 28,
+            "Y": 414,
+            "Width": 228,
+            "Height": 8,
+            "Color": {
+              "Red": 52,
+              "Green": 53,
+              "Blue": 74
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "flashBarBg",
+            "X": 280,
+            "Y": 414,
+            "Width": 228,
+            "Height": 8,
+            "Color": {
+              "Red": 52,
+              "Green": 53,
+              "Blue": 74
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "ramBarBg",
+            "X": 532,
+            "Y": 414,
+            "Width": 228,
+            "Height": 8,
+            "Color": {
+              "Red": 52,
+              "Green": 53,
+              "Blue": 74
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "weightsBar",
+            "X": 28,
+            "Y": 414,
+            "Width": 171,
+            "Height": 8,
+            "Color": {
+              "Red": 142,
+              "Green": 208,
+              "Blue": 129
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "flashBar",
+            "X": 280,
+            "Y": 414,
+            "Width": 50,
+            "Height": 8,
+            "Color": {
+              "Red": 245,
+              "Green": 215,
+              "Blue": 110
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "ramBar",
+            "X": 532,
+            "Y": 414,
+            "Width": 35,
+            "Height": 8,
+            "Color": {
+              "Red": 112,
+              "Green": 183,
+              "Blue": 242
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerInfo",
+            "X": 16,
+            "Y": 452,
+            "Width": 440,
+            "Height": 20,
+            "TextId": "__SingleUse_78R2",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerStatus",
+            "X": 484,
+            "Y": 452,
+            "Width": 300,
+            "Height": 20,
+            "TextId": "__SingleUse_ZTTU",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 254,
+              "Green": 154,
+              "Blue": 255
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "modelsToOverview",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnOverview"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Overview"
+            }
+          },
+          {
+            "InteractionName": "modelsToRealtime",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnRealtime"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Realtime"
+            }
+          },
+          {
+            "InteractionName": "modelsToControl",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnControl"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Control"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Realtime",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "backgroundBox",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 16,
+              "Green": 18,
+              "Blue": 30
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "navigationBox",
+            "X": 16,
+            "Y": 60,
+            "Width": 768,
+            "Height": 44,
+            "Color": {
+              "Red": 41,
+              "Green": 35,
+              "Blue": 68
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appTitle",
+            "X": 16,
+            "Y": 10,
+            "Width": 440,
+            "Height": 28,
+            "TextId": "__SingleUse_X78V",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appSubtitle",
+            "X": 16,
+            "Y": 38,
+            "Width": 440,
+            "Height": 20,
+            "TextId": "__SingleUse_R098",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnOverview",
+            "X": 16,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_I7XZ",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnModels",
+            "X": 208,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_JU51",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnRealtime",
+            "X": 400,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_C5T7",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnControl",
+            "X": 592,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_020I",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "activeTabIndicator",
+            "X": 400,
+            "Y": 101,
+            "Width": 192,
+            "Height": 3,
+            "Color": {
+              "Red": 232,
+              "Green": 180,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "simulationIndicator",
+            "X": 592,
+            "Y": 16,
+            "Width": 192,
+            "Height": 32,
+            "Color": {
+              "Red": 51,
+              "Green": 43,
+              "Blue": 37
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "simulationText",
+            "X": 592,
+            "Y": 22,
+            "Width": 192,
+            "Height": 20,
+            "TextId": "__SingleUse_5NT9",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 224,
+              "Green": 181,
+              "Blue": 104
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerInfo",
+            "X": 16,
+            "Y": 452,
+            "Width": 440,
+            "Height": 20,
+            "TextId": "__SingleUse_F99E",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "inferenceCard",
+            "X": 16,
+            "Y": 120,
+            "Width": 183,
+            "Height": 84,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "responseCard",
+            "X": 211,
+            "Y": 120,
+            "Width": 183,
+            "Height": 84,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "cpuCard",
+            "X": 406,
+            "Y": 120,
+            "Width": 183,
+            "Height": 84,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "missesCard",
+            "X": 601,
+            "Y": 120,
+            "Width": 183,
+            "Height": 84,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "inferenceTitle",
+            "X": 28,
+            "Y": 130,
+            "Width": 159,
+            "Height": 20,
+            "TextId": "__SingleUse_BTW7",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "responseTitle",
+            "X": 223,
+            "Y": 130,
+            "Width": 159,
+            "Height": 20,
+            "TextId": "__SingleUse_YSA1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "cpuTitle",
+            "X": 418,
+            "Y": 130,
+            "Width": 159,
+            "Height": 20,
+            "TextId": "__SingleUse_ZEA0",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "missesTitle",
+            "X": 613,
+            "Y": 130,
+            "Width": 159,
+            "Height": 20,
+            "TextId": "__SingleUse_T317",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "inferenceValue",
+            "X": 28,
+            "Y": 158,
+            "Width": 159,
+            "Height": 34,
+            "TextId": "__SingleUse_ZLWV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 180,
+              "Blue": 84
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_INKK",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "responseValue",
+            "X": 223,
+            "Y": 158,
+            "Width": 159,
+            "Height": 34,
+            "TextId": "__SingleUse_FKCP",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 56,
+              "Green": 217,
+              "Blue": 230
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_R66N",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "cpuValue",
+            "X": 418,
+            "Y": 158,
+            "Width": 159,
+            "Height": 34,
+            "TextId": "__SingleUse_ARS0",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 229,
+              "Green": 232,
+              "Blue": 107
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_7DNF",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "missesValue",
+            "X": 613,
+            "Y": 158,
+            "Width": 159,
+            "Height": 34,
+            "TextId": "__SingleUse_A620",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 142,
+              "Green": 208,
+              "Blue": 129
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_71JG",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "inferenceGraphCard",
+            "X": 16,
+            "Y": 216,
+            "Width": 378,
+            "Height": 176,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "cpuGraphCard",
+            "X": 406,
+            "Y": 216,
+            "Width": 378,
+            "Height": 176,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "inferenceGraphTitle",
+            "X": 28,
+            "Y": 226,
+            "Width": 354,
+            "Height": 24,
+            "TextId": "__SingleUse_W26Q",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "cpuGraphTitle",
+            "X": 418,
+            "Y": 226,
+            "Width": 354,
+            "Height": 24,
+            "TextId": "__SingleUse_SW8M",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "inferenceGraph",
+            "X": 28,
+            "Y": 254,
+            "Width": 354,
+            "Height": 126,
+            "DataSeed": -400248719,
+            "NumberOfValues": 60,
+            "MaxY": 20.0,
+            "Precision": "0.1",
+            "LastIndex": 59,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 8,
+            "LabelSizeBottom": 22,
+            "LabelSizeLeft": 40,
+            "LabelSizeRight": 16,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ],
+            "XAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "Interval": 10.0,
+              "LineWidth": 1
+            },
+            "YAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "Interval": 5.0,
+              "LineWidth": 1
+            },
+            "XAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "TextId": "__SingleUse_K21F",
+              "TextRotation": "0",
+              "Position": "Bottom"
+            },
+            "YAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 5.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "TextId": "__SingleUse_FFD8",
+              "TextRotation": "0",
+              "Position": "Left"
+            }
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "cpuGraph",
+            "X": 418,
+            "Y": 254,
+            "Width": 354,
+            "Height": 126,
+            "DataSeed": -432027462,
+            "NumberOfValues": 60,
+            "MaxY": 100.0,
+            "Precision": "0.1",
+            "LastIndex": 59,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 8,
+            "LabelSizeBottom": 22,
+            "LabelSizeLeft": 40,
+            "LabelSizeRight": 16,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ],
+            "XAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "Interval": 10.0,
+              "LineWidth": 1
+            },
+            "YAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "Interval": 25.0,
+              "LineWidth": 1
+            },
+            "XAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "TextId": "__SingleUse_08KL",
+              "TextRotation": "0",
+              "Position": "Bottom"
+            },
+            "YAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 25.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 169,
+                "Green": 169,
+                "Blue": 191
+              },
+              "TextId": "__SingleUse_WWEK",
+              "TextRotation": "0",
+              "Position": "Left"
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "runtimeInfoBar",
+            "X": 16,
+            "Y": 404,
+            "Width": 768,
+            "Height": 36,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "deadlineInfo",
+            "X": 28,
+            "Y": 413,
+            "Width": 180,
+            "Height": 20,
+            "TextId": "__SingleUse_PT1O",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_IQBF",
+              "UseBuffer": true,
+              "BufferSize": 32
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "periodInfo",
+            "X": 220,
+            "Y": 413,
+            "Width": 180,
+            "Height": 20,
+            "TextId": "__SingleUse_AP5O",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "schedulerInfo",
+            "X": 420,
+            "Y": 413,
+            "Width": 210,
+            "Height": 20,
+            "TextId": "__SingleUse_1NWV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "deadlineStatus",
+            "X": 640,
+            "Y": 413,
+            "Width": 132,
+            "Height": 13,
+            "TextId": "__SingleUse_ITCO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 69,
+              "Green": 214,
+              "Blue": 163
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_5E33",
+              "UseBuffer": true,
+              "BufferSize": 24
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerStatus",
+            "X": 584,
+            "Y": 452,
+            "Width": 200,
+            "Height": 20,
+            "TextId": "__SingleUse_NWO0",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 254,
+              "Green": 154,
+              "Blue": 255
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "realtimeToOverview",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnOverview"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Overview"
+            }
+          },
+          {
+            "InteractionName": "realtimeToModels",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnModels"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "AIModels"
+            }
+          },
+          {
+            "InteractionName": "realtimeToControl",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnControl"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Control"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Control",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "backgroundBox",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Red": 16,
+              "Green": 18,
+              "Blue": 30
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "navigationBox",
+            "X": 16,
+            "Y": 60,
+            "Width": 768,
+            "Height": 44,
+            "Color": {
+              "Red": 41,
+              "Green": 35,
+              "Blue": 68
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appTitle",
+            "X": 16,
+            "Y": 10,
+            "Width": 440,
+            "Height": 28,
+            "TextId": "__SingleUse_VUI9",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "appSubtitle",
+            "X": 16,
+            "Y": 38,
+            "Width": 440,
+            "Height": 20,
+            "TextId": "__SingleUse_8CZM",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnOverview",
+            "X": 16,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_BW67",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnModels",
+            "X": 208,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_0KT9",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnRealtime",
+            "X": 400,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_B0NK",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnControl",
+            "X": 592,
+            "Y": 60,
+            "Width": 192,
+            "Height": 44,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 12,
+                "TextId": "__SingleUse_IAEL",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 192,
+                "Height": 44,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 1,
+                "ColorReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "activeTabIndicator",
+            "X": 592,
+            "Y": 101,
+            "Width": 192,
+            "Height": 3,
+            "Color": {
+              "Red": 232,
+              "Green": 180,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "simulationIndicator",
+            "X": 592,
+            "Y": 16,
+            "Width": 192,
+            "Height": 32,
+            "Color": {
+              "Red": 51,
+              "Green": 43,
+              "Blue": 37
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "simulationText",
+            "X": 592,
+            "Y": 22,
+            "Width": 192,
+            "Height": 20,
+            "TextId": "__SingleUse_3DHJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 224,
+              "Green": 181,
+              "Blue": 104
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerInfo",
+            "X": 16,
+            "Y": 452,
+            "Width": 440,
+            "Height": 20,
+            "TextId": "__SingleUse_9AWO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "footerStatus",
+            "X": 584,
+            "Y": 452,
+            "Width": 200,
+            "Height": 20,
+            "TextId": "__SingleUse_YA9S",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 254,
+              "Green": 154,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "configCard",
+            "X": 16,
+            "Y": 120,
+            "Width": 460,
+            "Height": 320,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "experimentStatusCard",
+            "X": 488,
+            "Y": 120,
+            "Width": 296,
+            "Height": 320,
+            "Color": {
+              "Red": 32,
+              "Green": 33,
+              "Blue": 50
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "configTitle",
+            "X": 28,
+            "Y": 130,
+            "Width": 436,
+            "Height": 26,
+            "TextId": "__SingleUse_LE54",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "experimentStatusTitle",
+            "X": 500,
+            "Y": 130,
+            "Width": 272,
+            "Height": 26,
+            "TextId": "__SingleUse_WU4J",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "modelSelectionLabel",
+            "X": 28,
+            "Y": 163,
+            "Width": 200,
+            "Height": 24,
+            "TextId": "__SingleUse_BVOM",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnFP32",
+            "X": 250,
+            "Y": 157,
+            "Width": 100,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 6,
+                "TextId": "__SingleUse_WKGY",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 100,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnINT8",
+            "X": 356,
+            "Y": 157,
+            "Width": 100,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 6,
+                "TextId": "__SingleUse_VWB2",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 100,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "configSeparator1",
+            "X": 28,
+            "Y": 200,
+            "Width": 436,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "workloadLabel",
+            "X": 28,
+            "Y": 208,
+            "Width": 250,
+            "Height": 24,
+            "TextId": "__SingleUse_5D0Q",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "workloadValue",
+            "X": 364,
+            "Y": 206,
+            "Width": 100,
+            "Height": 26,
+            "TextId": "__SingleUse_F23Q",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 229,
+              "Green": 232,
+              "Blue": 107
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_PM56",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnLoad0",
+            "X": 28,
+            "Y": 236,
+            "Width": 103,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 6,
+                "TextId": "__SingleUse_OBWO",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 103,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnLoad25",
+            "X": 139,
+            "Y": 236,
+            "Width": 103,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 6,
+                "TextId": "__SingleUse_OIXD",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 229,
+                  "Green": 232,
+                  "Blue": 107
+                },
+                "ColorPressed": {
+                  "Red": 229,
+                  "Green": 232,
+                  "Blue": 107
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 103,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 229,
+                  "Green": 232,
+                  "Blue": 107
+                },
+                "ColorBorderPressed": {
+                  "Red": 229,
+                  "Green": 232,
+                  "Blue": 107
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnLoad50",
+            "X": 250,
+            "Y": 236,
+            "Width": 103,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 6,
+                "TextId": "__SingleUse_EAX7",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 103,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnLoad75",
+            "X": 361,
+            "Y": 236,
+            "Width": 103,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 6,
+                "TextId": "__SingleUse_GZY4",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 103,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Box",
+            "Name": "configSeparator2",
+            "X": 28,
+            "Y": 280,
+            "Width": 436,
+            "Height": 1,
+            "Color": {
+              "Red": 69,
+              "Green": 64,
+              "Blue": 95
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "deadlineLabel",
+            "X": 28,
+            "Y": 294,
+            "Width": 250,
+            "Height": 24,
+            "TextId": "__SingleUse_3RGB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "deadlineValue",
+            "X": 338,
+            "Y": 290,
+            "Width": 80,
+            "Height": 28,
+            "TextId": "__SingleUse_X076",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 112,
+              "Green": 183,
+              "Blue": 242
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_Z2D8",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnDeadlineMinus",
+            "X": 292,
+            "Y": 288,
+            "Width": 38,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 3,
+                "TextId": "__SingleUse_9061",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 38,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnDeadlinePlus",
+            "X": 426,
+            "Y": 288,
+            "Width": 38,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 3,
+                "TextId": "__SingleUse_QJ0J",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 38,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "samplesLabel",
+            "X": 28,
+            "Y": 342,
+            "Width": 250,
+            "Height": 24,
+            "TextId": "__SingleUse_2XQO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "samplesValue",
+            "X": 338,
+            "Y": 338,
+            "Width": 80,
+            "Height": 28,
+            "TextId": "__SingleUse_6B48",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 112,
+              "Green": 183,
+              "Blue": 242
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_Q28P",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnSamplesMinus",
+            "X": 292,
+            "Y": 336,
+            "Width": 38,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 3,
+                "TextId": "__SingleUse_R47Z",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 38,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnSamplesPlus",
+            "X": 426,
+            "Y": 336,
+            "Width": 38,
+            "Height": 32,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 3,
+                "TextId": "__SingleUse_S00Q",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                },
+                "ColorPressed": {
+                  "Red": 241,
+                  "Green": 243,
+                  "Blue": 250
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 38,
+                "Height": 32,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 41,
+                  "Green": 35,
+                  "Blue": 68
+                },
+                "ColorPressed": {
+                  "Red": 157,
+                  "Green": 131,
+                  "Blue": 219
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 64,
+                  "Blue": 95
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "replayPeriodInfo",
+            "X": 28,
+            "Y": 388,
+            "Width": 436,
+            "Height": 20,
+            "TextId": "__SingleUse_9GYN",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "modelSelectionInfo",
+            "X": 28,
+            "Y": 410,
+            "Width": 436,
+            "Height": 20,
+            "TextId": "__SingleUse_DA7L",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 134,
+              "Blue": 196
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "statusIndicatorBg",
+            "X": 500,
+            "Y": 160,
+            "Width": 272,
+            "Height": 40,
+            "Color": {
+              "Red": 41,
+              "Green": 35,
+              "Blue": 68
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "experimentState",
+            "X": 535,
+            "Y": 170,
+            "Width": 225,
+            "Height": 24,
+            "TextId": "__SingleUse_H8QS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 224,
+              "Green": 181,
+              "Blue": 104
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_X5UJ",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "Circle",
+            "Name": "statusDot",
+            "X": 511,
+            "Y": 169,
+            "Width": 18,
+            "Height": 18,
+            "Color": {
+              "Red": 224,
+              "Green": 181,
+              "Blue": 104
+            },
+            "CenterX": 40.0,
+            "CenterY": 40.0,
+            "Radius": 40.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "processedLabel",
+            "X": 500,
+            "Y": 212,
+            "Width": 170,
+            "Height": 24,
+            "TextId": "__SingleUse_0KYM",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "processedValue",
+            "X": 672,
+            "Y": 210,
+            "Width": 100,
+            "Height": 26,
+            "TextId": "__SingleUse_J0KY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 241,
+              "Green": 243,
+              "Blue": 250
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_4PYX",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "progressBarBg",
+            "X": 500,
+            "Y": 242,
+            "Width": 272,
+            "Height": 9,
+            "Color": {
+              "Red": 52,
+              "Green": 53,
+              "Blue": 74
+            }
+          },
+          {
+            "Type": "Box",
+            "Name": "progressBarFill",
+            "X": 500,
+            "Y": 242,
+            "Width": 1,
+            "Height": 9,
+            "Color": {
+              "Red": 69,
+              "Green": 214,
+              "Blue": 163
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "progressPercentage",
+            "X": 500,
+            "Y": 259,
+            "Width": 272,
+            "Height": 20,
+            "TextId": "__SingleUse_NP4K",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 169,
+              "Green": 169,
+              "Blue": 191
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_POM8",
+              "UseBuffer": true,
+              "BufferSize": 24
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnStart",
+            "X": 500,
+            "Y": 288,
+            "Width": 272,
+            "Height": 40,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 10,
+                "TextId": "__SingleUse_N318",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 69,
+                  "Green": 214,
+                  "Blue": 163
+                },
+                "ColorPressed": {
+                  "Red": 69,
+                  "Green": 214,
+                  "Blue": 163
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 272,
+                "Height": 40,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 36,
+                  "Green": 75,
+                  "Blue": 64
+                },
+                "ColorPressed": {
+                  "Red": 55,
+                  "Green": 111,
+                  "Blue": 93
+                },
+                "ColorBorderReleased": {
+                  "Red": 69,
+                  "Green": 214,
+                  "Blue": 163
+                },
+                "ColorBorderPressed": {
+                  "Red": 69,
+                  "Green": 214,
+                  "Blue": 163
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnReset",
+            "X": 500,
+            "Y": 388,
+            "Width": 272,
+            "Height": 36,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 10,
+                "TextId": "__SingleUse_R1TF",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 239,
+                  "Green": 231,
+                  "Blue": 218
+                },
+                "ColorPressed": {
+                  "Red": 239,
+                  "Green": 231,
+                  "Blue": 218
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 272,
+                "Height": 36,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 107,
+                  "Green": 112,
+                  "Blue": 92
+                },
+                "ColorPressed": {
+                  "Red": 210,
+                  "Green": 180,
+                  "Blue": 140
+                },
+                "ColorBorderReleased": {
+                  "Red": 239,
+                  "Green": 231,
+                  "Blue": 218
+                },
+                "ColorBorderPressed": {
+                  "Red": 239,
+                  "Green": 231,
+                  "Blue": 218
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "btnStop",
+            "X": 500,
+            "Y": 338,
+            "Width": 272,
+            "Height": 40,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "TextButtonStyle",
+                "Y": 10,
+                "TextId": "__SingleUse_E9D2",
+                "TextRotation": "0",
+                "ColorReleased": {
+                  "Red": 239,
+                  "Green": 129,
+                  "Blue": 141
+                },
+                "ColorPressed": {
+                  "Red": 239,
+                  "Green": 129,
+                  "Blue": 141
+                }
+              },
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 272,
+                "Height": 40,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 2,
+                "ColorReleased": {
+                  "Red": 73,
+                  "Green": 45,
+                  "Blue": 57
+                },
+                "ColorPressed": {
+                  "Red": 121,
+                  "Green": 62,
+                  "Blue": 75
+                },
+                "ColorBorderReleased": {
+                  "Red": 239,
+                  "Green": 129,
+                  "Blue": 141
+                },
+                "ColorBorderPressed": {
+                  "Red": 239,
+                  "Green": 129,
+                  "Blue": 141
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "controlToOverview",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnOverview"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Overview"
+            }
+          },
+          {
+            "InteractionName": "controlToModels",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnModels"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "AIModels"
+            }
+          },
+          {
+            "InteractionName": "controlToRealtime",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnRealtime"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Realtime"
+            }
+          },
+          {
+            "InteractionName": "selectFP32",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnFP32"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onSelectFP32"
+            }
+          },
+          {
+            "InteractionName": "selectINT8",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnINT8"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onSelectINT8"
+            }
+          },
+          {
+            "InteractionName": "selectLoad0",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnLoad0"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onLoad0"
+            }
+          },
+          {
+            "InteractionName": "selectLoad25",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnLoad25"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onLoad25"
+            }
+          },
+          {
+            "InteractionName": "selectLoad50",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnLoad50"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onLoad50"
+            }
+          },
+          {
+            "InteractionName": "selectLoad75",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnLoad75"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onLoad75"
+            }
+          },
+          {
+            "InteractionName": "decreaseDeadline",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnDeadlineMinus"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onDeadlineMinus"
+            }
+          },
+          {
+            "InteractionName": "increaseDeadline",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnDeadlinePlus"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onDeadlinePlus"
+            }
+          },
+          {
+            "InteractionName": "decreaseSamples",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnSamplesMinus"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onSamplesMinus"
+            }
+          },
+          {
+            "InteractionName": "increaseSamples",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnSamplesPlus"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onSamplesPlus"
+            }
+          },
+          {
+            "InteractionName": "startExperiment",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnStart"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onStart"
+            }
+          },
+          {
+            "InteractionName": "stopExperiment",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnStop"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onStop"
+            }
+          },
+          {
+            "InteractionName": "resetExperiment",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnReset"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onReset"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "AcousticSense_RT_HMI",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 24,
+    "StartupScreenName": "Overview",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "touchgfx",
+    "UIPath": ".",
+    "ApplicationTemplateName": "Simulator",
+    "ApplicationTemplateVersion": "2.0.0",
+    "ApplicationTemplateDescription": "Simulator Application Template",
+    "AvailableColorDepths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      24
+    ],
+    "AvailableLCDs": {
+      "1": "LCD1bpp",
+      "2": "LCD2bpp",
+      "4": "LCD4bpp",
+      "8": "LCD8bpp_ARGB2222",
+      "16": "LCD16bpp",
+      "24": "LCD24bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD24bpp": {
+        "Id": "LCD24bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommand": "",
+    "FlashTargetCommand": "",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "AdditionalFeatures": [
+      "VectorFonts"
+    ]
+  },
+  "Version": "4.26.0",
+  "CreatedBy": "4.26.0"
+}

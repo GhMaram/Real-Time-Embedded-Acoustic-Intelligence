@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.26.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_IQBF" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Deadline: 100 ms</Translation>
+      </Text>
+      <Text Id="__SingleUse_POM8" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0% completed</Translation>
+      </Text>
+      <Text Id="__SingleUse_4PYX" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0 / 50</Translation>
+      </Text>
+      <Text Id="__SingleUse_X5UJ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">READY</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q28P" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">50</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z2D8" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">100</Translation>
+      </Text>
+      <Text Id="__SingleUse_PM56" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">25%</Translation>
+      </Text>
+      <Text Id="__SingleUse_5E33" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">NO MISSES</Translation>
+      </Text>
+      <Text Id="__SingleUse_71JG" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_7DNF" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">25%</Translation>
+      </Text>
+      <Text Id="__SingleUse_R66N" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">9.15 ms</Translation>
+      </Text>
+      <Text Id="__SingleUse_INKK" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">8.24 ms</Translation>
+      </Text>
+      <Text Id="__SingleUse_OS7P" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_5OKY" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">25%</Translation>
+      </Text>
+      <Text Id="__SingleUse_CMFH" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">8.24 ms</Translation>
+      </Text>
+      <Text Id="__SingleUse_P07I" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">INT8</Translation>
+      </Text>
+      <Text Id="__SingleUse_VXDH" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0.000</Translation>
+      </Text>
+      <Text Id="__SingleUse_L56S" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">NORMAL</Translation>
+      </Text>
+      <Text Id="__SingleUse_R1TF" Alignment="Center" TypographyId="Typography11">
+        <Translation Language="GB">RESET</Translation>
+      </Text>
+      <Text Id="__SingleUse_E9D2" Alignment="Center" TypographyId="Typography11">
+        <Translation Language="GB">STOP</Translation>
+      </Text>
+      <Text Id="__SingleUse_N318" Alignment="Center" TypographyId="Typography11">
+        <Translation Language="GB">START EXPERIMENT</Translation>
+      </Text>
+      <Text Id="__SingleUse_NP4K" Alignment="Center" TypographyId="Typography7">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_J0KY" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_0KYM" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Samples processed</Translation>
+      </Text>
+      <Text Id="__SingleUse_H8QS" Alignment="Left" TypographyId="Typography3">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_DA7L" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">Model selection: simulation only</Translation>
+      </Text>
+      <Text Id="__SingleUse_9GYN" Alignment="Left" TypographyId="Typography7">
+        <Translation Language="GB">Replay period: 1000 ms</Translation>
+      </Text>
+      <Text Id="__SingleUse_S00Q" Alignment="Center" TypographyId="Typography10">
+        <Translation Language="GB">+</Translation>
+      </Text>
+      <Text Id="__SingleUse_R47Z" Alignment="Center" TypographyId="Typography10">
+        <Translation Language="GB">-</Translation>
+      </Text>
+      <Text Id="__SingleUse_6B48" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_2XQO" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Number of samples</Translation>
+      </Text>
+      <Text Id="__SingleUse_QJ0J" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">+</Translation>
+      </Text>
+      <Text Id="__SingleUse_9061" Alignment="Center" TypographyId="Typography10">
+        <Translation Language="GB">-</Translation>
+      </Text>
+      <Text Id="__SingleUse_X076" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_3RGB" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Deadline (ms)</Translation>
+      </Text>
+      <Text Id="__SingleUse_GZY4" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">75%</Translation>
+      </Text>
+      <Text Id="__SingleUse_EAX7" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">50%</Translation>
+      </Text>
+      <Text Id="__SingleUse_OIXD" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">25%</Translation>
+      </Text>
+      <Text Id="__SingleUse_OBWO" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">0%</Translation>
+      </Text>
+      <Text Id="__SingleUse_F23Q" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_5D0Q" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">CPU Workload</Translation>
+      </Text>
+      <Text Id="__SingleUse_VWB2" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">INT8</Translation>
+      </Text>
+      <Text Id="__SingleUse_WKGY" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">FP32</Translation>
+      </Text>
+      <Text Id="__SingleUse_BVOM" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">AI Model</Translation>
+      </Text>
+      <Text Id="__SingleUse_WU4J" Alignment="Left" TypographyId="Typography6">
+        <Translation Language="GB">Experiment Status</Translation>
+      </Text>
+      <Text Id="__SingleUse_LE54" Alignment="Left" TypographyId="Typography6">
+        <Translation Language="GB">Experiment Configuration</Translation>
+      </Text>
+      <Text Id="__SingleUse_YA9S" Alignment="Right" TypographyId="Typography2">
+        <Translation Language="GB">SIMULATED CONTROL</Translation>
+      </Text>
+      <Text Id="__SingleUse_9AWO" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">STM32F407 / FreeRTOS / TinyML</Translation>
+      </Text>
+      <Text Id="__SingleUse_3DHJ" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">SIMULATION MODE</Translation>
+      </Text>
+      <Text Id="__SingleUse_IAEL" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">Control</Translation>
+      </Text>
+      <Text Id="__SingleUse_B0NK" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB"> Real-Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_0KT9" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">AI Models</Translation>
+      </Text>
+      <Text Id="__SingleUse_BW67" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">Overview</Translation>
+      </Text>
+      <Text Id="__SingleUse_8CZM" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">Industrial Acoustic Intelligence</Translation>
+      </Text>
+      <Text Id="__SingleUse_VUI9" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB">ACOUSTICSENSE RT</Translation>
+      </Text>
+      <Text Id="__SingleUse_NWO0" Alignment="Right" TypographyId="Typography2">
+        <Translation Language="GB">MOCK DATA</Translation>
+      </Text>
+      <Text Id="__SingleUse_ITCO" Alignment="Right" TypographyId="Typography7">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_1NWV" Alignment="Left" TypographyId="Typography7">
+        <Translation Language="GB">Scheduler: FreeRTOS</Translation>
+      </Text>
+      <Text Id="__SingleUse_AP5O" Alignment="Left" TypographyId="Typography7">
+        <Translation Language="GB">Period: 1000 ms</Translation>
+      </Text>
+      <Text Id="__SingleUse_PT1O" Alignment="Left" TypographyId="Typography7">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_08KL" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_WWEK" Alignment="Right" TypographyId="Typography2">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_FFD8" Alignment="Right" TypographyId="Typography2">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_K21F" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_SW8M" Alignment="Left" TypographyId="Typography8">
+        <Translation Language="GB">CPU Utilization History (%)</Translation>
+      </Text>
+      <Text Id="__SingleUse_W26Q" Alignment="Left" TypographyId="Typography8">
+        <Translation Language="GB">Inference Time History (ms)</Translation>
+      </Text>
+      <Text Id="__SingleUse_A620" Alignment="Left" TypographyId="Typography9">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_ARS0" Alignment="Left" TypographyId="Typography9">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_FKCP" Alignment="Left" TypographyId="Typography9">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZLWV" Alignment="Left" TypographyId="Typography9">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_T317" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Deadline Misses</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZEA0" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">CPU Load</Translation>
+      </Text>
+      <Text Id="__SingleUse_YSA1" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Response Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_BTW7" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Inference Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_F99E" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">STM32F407 / FreeRTOS / TinyML</Translation>
+      </Text>
+      <Text Id="__SingleUse_5NT9" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">SIMULATION MODE</Translation>
+      </Text>
+      <Text Id="__SingleUse_020I" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">Control</Translation>
+      </Text>
+      <Text Id="__SingleUse_C5T7" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB"> Real-Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_JU51" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">AI Models</Translation>
+      </Text>
+      <Text Id="__SingleUse_I7XZ" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">Overview</Translation>
+      </Text>
+      <Text Id="__SingleUse_R098" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">Industrial Acoustic Intelligence</Translation>
+      </Text>
+      <Text Id="__SingleUse_X78V" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB">ACOUSTICSENSE RT</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZTTU" Alignment="Right" TypographyId="Typography2">
+        <Translation Language="GB">AI STUDIO ESTIMATES</Translation>
+      </Text>
+      <Text Id="__SingleUse_78R2" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">STM32F407 / FreeRTOS / TinyML</Translation>
+      </Text>
+      <Text Id="__SingleUse_0G8F" Alignment="Left" TypographyId="Typography9">
+        <Translation Language="GB">15.4%</Translation>
+      </Text>
+      <Text Id="__SingleUse_8USB" Alignment="Left" TypographyId="Typography9">
+        <Translation Language="GB">21.9%</Translation>
+      </Text>
+      <Text Id="__SingleUse_NSND" Alignment="Left" TypographyId="Typography9">
+        <Translation Language="GB">75%</Translation>
+      </Text>
+      <Text Id="__SingleUse_MJ1I" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">AI RAM Reduction</Translation>
+      </Text>
+      <Text Id="__SingleUse_QVXW" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">AI Flash Reduction</Translation>
+      </Text>
+      <Text Id="__SingleUse_C6D2" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Weights Reduction</Translation>
+      </Text>
+      <Text Id="__SingleUse_HENT" Alignment="Left" TypographyId="Typography6">
+        <Translation Language="GB">Quantization Benefits</Translation>
+      </Text>
+      <Text Id="__SingleUse_3VZ6" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">6 KB</Translation>
+      </Text>
+      <Text Id="__SingleUse_IV1I" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">227,608</Translation>
+      </Text>
+      <Text Id="__SingleUse_5CVO" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">11 KB</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q3AC" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">25 KB</Translation>
+      </Text>
+      <Text Id="__SingleUse_APOV" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">24 KB</Translation>
+      </Text>
+      <Text Id="__SingleUse_3WQ0" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">229,784</Translation>
+      </Text>
+      <Text Id="__SingleUse_5PYP" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">13 KB</Translation>
+      </Text>
+      <Text Id="__SingleUse_CDBD" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">32 KB</Translation>
+      </Text>
+      <Text Id="__SingleUse_C4E0" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Weights storage</Translation>
+      </Text>
+      <Text Id="__SingleUse_YPU7" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_711A" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Operations (MACC)</Translation>
+      </Text>
+      <Text Id="__SingleUse_PR0B" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Estimated AI RAM</Translation>
+      </Text>
+      <Text Id="__SingleUse_MYLA" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Estimated AI Flash</Translation>
+      </Text>
+      <Text Id="__SingleUse_S0PO" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Weights storage</Translation>
+      </Text>
+      <Text Id="__SingleUse_455E" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Operations (MACC)</Translation>
+      </Text>
+      <Text Id="__SingleUse_6XLV" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Estimated AI RAM</Translation>
+      </Text>
+      <Text Id="__SingleUse_UHFM" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Estimated AI Flash</Translation>
+      </Text>
+      <Text Id="__SingleUse_SUHQ" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">8-bit integer precision</Translation>
+      </Text>
+      <Text Id="__SingleUse_6SF8" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">32-bit floating-point precision</Translation>
+      </Text>
+      <Text Id="__SingleUse_UVF3" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">INT8 MODEL</Translation>
+      </Text>
+      <Text Id="__SingleUse_881H" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">FP32 MODEL</Translation>
+      </Text>
+      <Text Id="__SingleUse_JUBX" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">SIMULATION MODE</Translation>
+      </Text>
+      <Text Id="__SingleUse_T30P" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">Control</Translation>
+      </Text>
+      <Text Id="__SingleUse_K9PX" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB"> Real-Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_F65N" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">AI Models</Translation>
+      </Text>
+      <Text Id="__SingleUse_UGNK" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">Overview</Translation>
+      </Text>
+      <Text Id="__SingleUse_USH3" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">Industrial Acoustic Intelligence</Translation>
+      </Text>
+      <Text Id="__SingleUse_70BA" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB">ACOUSTICSENSE RT</Translation>
+      </Text>
+      <Text Id="__SingleUse_FVFF" Alignment="Right" TypographyId="Typography2">
+        <Translation Language="GB">MOCK DATA</Translation>
+      </Text>
+      <Text Id="__SingleUse_98SN" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">STM32F407 / FreeRTOS / TinyML</Translation>
+      </Text>
+      <Text Id="__SingleUse_VJW4" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_IHBG" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_1ECT" Alignment="Right" TypographyId="Typography6">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_XLLY" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Missed deadlines</Translation>
+      </Text>
+      <Text Id="__SingleUse_99Q1" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">CPU load</Translation>
+      </Text>
+      <Text Id="__SingleUse_22EJ" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">Inference time</Translation>
+      </Text>
+      <Text Id="__SingleUse_EOT2" Alignment="Left" TypographyId="Typography6">
+        <Translation Language="GB">Real-Time Monitoring</Translation>
+      </Text>
+      <Text Id="__SingleUse_B0FS" Alignment="Right" TypographyId="Typography2">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_JF0T" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z6L2" Alignment="Left" TypographyId="Typography7">
+        <Translation Language="GB">Anomaly score over time (%)</Translation>
+      </Text>
+      <Text Id="__SingleUse_R16S" Alignment="Left" TypographyId="Typography6">
+        <Translation Language="GB">Acoustic Anomaly History</Translation>
+      </Text>
+      <Text Id="__SingleUse_XVXR" Alignment="Left" TypographyId="Typography5">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_97JN" Alignment="Left" TypographyId="Typography5">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_W2NF" Alignment="Left" TypographyId="Typography5">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_B9WH" Alignment="Left" TypographyId="Typography3">
+        <Translation Language="GB">Active Model</Translation>
+      </Text>
+      <Text Id="__SingleUse_QO8E" Alignment="Left" TypographyId="Typography3">
+        <Translation Language="GB">Anomaly Score</Translation>
+      </Text>
+      <Text Id="__SingleUse_X9LA" Alignment="Left" TypographyId="Typography3">
+        <Translation Language="GB">Machine Status</Translation>
+      </Text>
+      <Text Id="__SingleUse_FYMZ" Alignment="Center" TypographyId="Typography4">
+        <Translation Language="GB">SIMULATION MODE</Translation>
+      </Text>
+      <Text Id="__SingleUse_MSER" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">Control</Translation>
+      </Text>
+      <Text Id="__SingleUse_EEV1" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB"> Real-Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_3FUG" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB">AI Models</Translation>
+      </Text>
+      <Text Id="__SingleUse_8FRP" Alignment="Center" TypographyId="Typography3">
+        <Translation Language="GB"> Overview</Translation>
+      </Text>
+      <Text Id="__SingleUse_52KH" Alignment="Left" TypographyId="Typography2">
+        <Translation Language="GB">Industrial Acoustic Intelligence</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZW47" Alignment="Left" TypographyId="Typography1">
+        <Translation Language="GB"> ACOUSTICSENSE RT</Translation>
+      </Text>
+      <Text Id="Verdana" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB"> ACOUSTICSENSE RT</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters=" .%/:-+" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography1" Font="verdana.ttf" Size="24" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography2" Font="verdana.ttf" Size="12" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WidgetWildcardCharacters="-., 0123456789" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography3" Font="verdana.ttf" Size="16" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography4" Font="verdana.ttf" Size="14" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography5" Font="verdana.ttf" Size="30" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography6" Font="verdana.ttf" Size="18" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography7" Font="verdana.ttf" Size="13" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography8" Font="verdana.ttf" Size="17" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography9" Font="verdana.ttf" Size="26" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography10" Font="verdana.ttf" Size="22" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+    <Typography Id="Typography11" Font="verdana.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7E" />
+  </Typographies>
+</TextDatabase>
