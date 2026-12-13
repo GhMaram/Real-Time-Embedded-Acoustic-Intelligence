@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "evidence_source": "mock",
+  "analysis_pass": true,
+  "hardware_validation": "not established by analyzer",
+  "plan_sha256": "59b7aeb948e54cda0a284414f2fffc45588427242e0a9863918e9bd190136194",
+  "palette_sha256": "cdf6a9c3acf185e7fe826b0cfa5605d5f29484469c406e7398418a943b6b203e",
+  "analyzer_sha256": "d42405472545afd4e6b7dee8c06aebf939d384b320af6f6f0671e4092fa24423",
+  "collector_sha256": "27961ad45549411bfd855b7c94203650e7e75b6482c1643dce52735262357fa5",
+  "planned_runs": 30,
+  "analyzed_runs": 1,
+  "accepted_records": 50,
+  "planned_records": 1500,
+  "complete_campaign": false,
+  "matched_comparisons": 0,
+  "latest_per_run_mock": true,
+  "input_captures": [
+    {
+      "run_id": "RTOS-INT8-L25-R01",
+      "directory": "RTOS-INT8-L25-R01-20261214-000648-112652800",
+      "sha256": {
+        "raw.ndjson": "e0b02c31c5d86ccab04eda7f9efac4f98313f6cdd232ea603ca7c481e3fc090a",
+        "telemetry.csv": "952e7f3f873991b31fffc03f0afde2867cf449eb4042748b5ae6305148cd8d08",
+        "summary.json": "8158851ee541b705ba357e85dc325215f33f14276be9c852e31fc16d17bd2f43"
+      }
+    }
+  ],
+  "figures": [
+    "trace_RTOS-INT8-L25-R01",
+    "inference_mean",
+    "response_p95",
+    "response_variability",
+    "cpu_utilization",
+    "deadline_misses",
+    "campaign_coverage"
+  ],
+  "figure_files": 14,
+  "output_sha256": {
+    "campaign_coverage.csv": "b1ff740433c3d8f9bfb3191a4e8be796fcfd7e6e07fc8ee93f46b47317857e1c",
+    "condition_statistics.csv": "bb15de7a451ff67576973ebdf38795837d2bc32c6eff42fff7fed70aa387c4b9",
+    "figures/campaign_coverage.png": "9526b6a85756df3972a567cbce9242ceb0b687ef46b9c7863eda9cd8bfdb1236",
+    "figures/campaign_coverage.svg": "6f6e5533458d5bf9a5e8af2acf1f310971c1e779433bb0527d1a53fa759a2d63",
+    "figures/cpu_utilization.png": "fa5284cec587c5557e67d959be2db5edfc0f0e70f83cc6654935650acd1fb60c",
+    "figures/cpu_utilization.svg": "244da2ad92e9d0d92a1abb25859a2b5584591ffc30abeab7b0fbd54f0afcffdc",
+    "figures/deadline_misses.png": "166a10326af171e03b0903df488e1ffe2df957b57a16f9be9bf56c2428767291",
+    "figures/deadline_misses.svg": "d1cd9e9c97ab6f529987d3735493ac1e231aed0a7518aa8dc92a3d4e886b20af",
+    "figures/inference_mean.png": "5c4f382f97de510fee8b1aa4408763ba98b9a1bbe003361d76aa014a0887593d",
+    "figures/inference_mean.svg": "7e3134e0905b971c3dee60633d3caf11f904df34eaf1cbdb468eb8201c8d20cb",
+    "figures/response_p95.png": "31429e9abcf2c47a87fc837ad8cdac28c41668f1ecc20edd9c88a1c1496647a6",
+    "figures/response_p95.svg": "dc4c588423fdb6107c964d53d9f5732d78d85bcbd28d55c77a8648958a6dc7be",
+    "figures/response_variability.png": "faf83081990ada304ea210facba8067376b1267ce455582b6a33056cf54169d4",
+    "figures/response_variability.svg": "116cfc7e7ac156c66b058fec02a3133388be8a987138ee1681469be81c3d8710",
+    "figures/trace_RTOS-INT8-L25-R01.png": "2f1992e29575e78d71cd2f6407e06dd21f8b65695bda468b32de347909dd153d",
+    "figures/trace_RTOS-INT8-L25-R01.svg": "b6b9e3a4e9fd4ac13565c4f7818ba82b3741b914ae0db1b907b3587d91bbe936",
+    "model_comparison.csv": "a6dbfb45edec66ca302d89806c8cfa55555467d72d322e223a50877b92ba3b41",
+    "report_tables.md": "61984aea1c964c7f3d0c0a9d19194094473326c17b5b51a20c528eb4edfe360f",
+    "run_statistics.csv": "8985a3cae5562900b330a5a2fadef8c9f23ac0cc17f3be1cad6c5e24ce71d681"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "evidence_source": "synthetic_test_only",
+  "passed": 15,
+  "total": 15,
+  "tests": [
+    "Collector output and schema compatibility",
+    "Mean, median, sample SD and linear percentiles",
+    "Empty and singleton statistics remain undefined where appropriate",
+    "Null CPU exclusion and expected mock statistics",
+    "Partial campaign and no fabricated FP32 comparison",
+    "Duplicate run rejection",
+    "Mock/hardware source rejection",
+    "Incomplete collection rejection",
+    "CSV tampering detection",
+    "Plan mismatch rejection",
+    "Feature index order mismatch rejection",
+    "Failed inference and deadline denominators",
+    "Full 30-run synthetic campaign and matched comparisons",
+    "PNG and SVG export, provenance and output hashes",
+    "Report carries mock warning and no unsupported comparison"
+  ],
+  "hardware_validation": "pending",
+  "analyzer_sha256": "d42405472545afd4e6b7dee8c06aebf939d384b320af6f6f0671e4092fa24423",
+  "collector_sha256": "27961ad45549411bfd855b7c94203650e7e75b6482c1643dce52735262357fa5",
+  "test_sha256": "fbf113c8ecd900fed38baf241d07c79fae9afca5fe86e968c7ab6b9a6b345a9f",
+  "palette_sha256": "cdf6a9c3acf185e7fe826b0cfa5605d5f29484469c406e7398418a943b6b203e",
+  "plan_sha256": "59b7aeb948e54cda0a284414f2fffc45588427242e0a9863918e9bd190136194"
+}

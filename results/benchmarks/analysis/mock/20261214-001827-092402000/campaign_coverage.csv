@@ -1,0 +1,11 @@
+condition,model,received_runs,planned_runs
+Bare metal 0% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,fp32,0,3
+Bare metal 0% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,int8,0,3
+RTOS 0% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,fp32,0,3
+RTOS 25% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,fp32,0,3
+RTOS 50% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,fp32,0,3
+RTOS 75% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,fp32,0,3
+RTOS 0% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,int8,0,3
+RTOS 25% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,int8,1,3
+RTOS 50% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,int8,0,3
+RTOS 75% | 25 MHz | 100 ms D | 1000 ms T | H1 | n=50,int8,0,3
