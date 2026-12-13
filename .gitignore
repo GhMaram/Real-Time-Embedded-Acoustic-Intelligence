@@ -1,15 +1,24 @@
-# Python virtual environments
+# ==================================================
+# Python environments and cache
+# ==================================================
 .venv/
 venv/
-
-# Python cache
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# STM32CubeIDE build files
+# ==================================================
+# IDE and local configuration
+# ==================================================
 workspace/
 .metadata/
+.vscode/
+.vs/
+*.user
+
+# ==================================================
+# STM32CubeIDE build files
+# ==================================================
 **/Debug/
 **/Release/
 *.o
@@ -18,54 +27,36 @@ workspace/
 *.bin
 *.hex
 
-# Raw datasets
-dataset/raw/
-*.zip
-
-# Temporary files
-*.log
-*.tmp
-Thumbs.db
-
-# Sensitive information
-.env
-.env.*
-*.key
-
-# Acoustic datasets and generated feature arrays
+# ==================================================
+# Acoustic datasets and generated features
+# ==================================================
 dataset/raw/
 dataset/processed/
 *.wav
 *.npy
 *.npz
 
-# TouchGFX simulator build files
-hmi/**/build/
-hmi/**/Debug/
-hmi/**/Release/
-hmi/**/simulator/gcc/build/
-
-# TouchGFX temporary build files
-hmi/**/build/
-hmi/**/Debug/
-hmi/**/Release/
-hmi/**/.vs/
-hmi/**/*.user
-hmi/**/*.log
-hmi/**/*.exe
-hmi/**/*.o
-hmi/**/*.d
-
-# TouchGFX external framework and generated files
+# ==================================================
+# TouchGFX framework and generated files
+# ==================================================
 hmi/AcousticSense_RT_HMI/touchgfx/
 hmi/AcousticSense_RT_HMI/generated/
+hmi/**/build/
+hmi/**/*.exe
+
+# ==================================================
+# Temporary files, archives and backups
+# ==================================================
+*.log
+*.tmp
+*.zip
+*.bak
 hmi/**/backup/
-hmi/**/*.bak
-hmi/**/*.zip
+Thumbs.db
 
-# Python cache
-__pycache__/
-*.pyc
-
-# VS Code local configuration
-.vscode/
+# ==================================================
+# Sensitive information
+# ==================================================
+.env
+.env.*
+*.key

@@ -1,0 +1,147 @@
+{
+  "scope": "Offline source-presence / wiring checks and ARM ELF inspection; not runtime or hardware tests",
+  "generated_utc": "2026-12-13T22:15:28.839906+00:00",
+  "checks": [
+    {
+      "check": "app: source and header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "experiment: source and header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "inference: source and header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "telemetry: source and header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "timing: source and header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "workload: source and header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Shared data types",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Task entry point wiring",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DWT initialization and scheduler calls",
+      "passed": true,
+      "detail": "Presence only; verify startup order on target"
+    },
+    {
+      "check": "Two queue creation calls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Queue put/get and blocking reception",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Experiment integration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Critical section calls present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DWT timestamps and CPU reporting wired",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Deadline comparison present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Runtime stats configuration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Runtime counter and idle accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Periodic workload and cycle counter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NDJSON serializer and mock flag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mock inference identified",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Debug ARM ELF exists",
+      "passed": true,
+      "detail": "Debug\\TinyML_F407_RTOS.elf"
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "elf": {
+    "path": "Debug\\TinyML_F407_RTOS.elf",
+    "size_on_disk_bytes": 1284012,
+    "sha256": "e20aa73b8b0f813fa266fb947afe042ddb7655823309ce3061a37b8a8a309144",
+    "modification_time_utc": "2026-12-13T22:03:07.104662+00:00",
+    "selected_section_bytes": {
+      ".text": 26200,
+      ".rodata": 688,
+      ".data": 160,
+      ".bss": 37292,
+      "._user_heap_stack": 1540
+    }
+  },
+  "source_sha256": {
+    "Core/Src/acoustic_app.c": "a168abf4f0dc1234554048d295f3cf5d102f62f4344309f5146ac2e1634800cb",
+    "Core/Inc/acoustic_app.h": "05f938f3f838f3532210abb5ffeeccd14be01b7a8b9c3ffd9336b7133c2fb502",
+    "Core/Src/acoustic_experiment.c": "a884e6ea38995e1b5cbce246c891f547830d520d22fabe47813c79bdf62676c7",
+    "Core/Inc/acoustic_experiment.h": "474df4db55f58a2a3a9c70bd862b45537850130914186de387efaf91ce4559b2",
+    "Core/Src/acoustic_inference.c": "a899ce5039244d723e43798f0a7c1568deaf1efa8d9b39e8473d195a2cd93561",
+    "Core/Inc/acoustic_inference.h": "4ae0aa158b74d170d15bebb4c1c6e3806f1769d2c6c509ca583e32e271b39c29",
+    "Core/Src/acoustic_telemetry.c": "1dabdfff9a065e476449815a68fb812ce34a71489ad8d50d092b0ac023bf4972",
+    "Core/Inc/acoustic_telemetry.h": "524e3079a80acd1361781a6235e334d647a6a5336292b6990cb32f89f06a728b",
+    "Core/Src/acoustic_timing.c": "839e899abcf97a139fa402268236050852b8d280903a9cf9004b4f77e1ee6f7b",
+    "Core/Inc/acoustic_timing.h": "7a490ddfb42cd13adfd33423bd6fba9a1e98adefc9f7db94909b237579f205a1",
+    "Core/Src/acoustic_workload.c": "9a5a3d4fdea410f7062f1f33e547826a515c7453445c77d108b5bfd7fdb00890",
+    "Core/Inc/acoustic_workload.h": "0875413ab8627d5b265160c907ac7c3bc3ccbf03cd4545f0126228d8c1ec441c",
+    "Core/Inc/acoustic_types.h": "46e0463aefcc90974e7d8167af75a71a9485b3c5c7a9c5644635fd4447f9b401",
+    "Core/Src/main.c": "2a56f6fe4cab476c2c7e5b2614ffca2ff621ea9e59720b67cd167f9ffce717b3",
+    "Core/Src/freertos.c": "83ee77bdc9cd53ee615d47caf7ade123acefeadd922beb3b468c4037b6130559",
+    "Core/Inc/FreeRTOSConfig.h": "4a9b51d8a7b00d5678d0783154a2c92f7978b3ac5144967e90b0e5c439d02069"
+  },
+  "hardware_validation": "PENDING",
+  "actual_cnn_execution": "PENDING",
+  "uart_delivery": "PENDING"
+}
