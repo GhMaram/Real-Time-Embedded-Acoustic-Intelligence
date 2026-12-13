@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-13T23:30:09.413042+00:00",
+  "scope": "offline handoff only; hardware and live HMI integration pending",
+  "checks": [
+    {
+      "name": "30-run benchmark plan",
+      "status": "PASS",
+      "detail": {
+        "runs": 30
+      }
+    },
+    {
+      "name": "RTOS source and ELF evidence",
+      "status": "PASS",
+      "detail": {
+        "checks": 21,
+        "elf_sha256": "e20aa73b8b0f813fa266fb947afe042ddb7655823309ce3061a37b8a8a309144",
+        "scope": "source checks + existing ELF; no runtime"
+      }
+    },
+    {
+      "name": "Benchmark regression evidence",
+      "status": "PASS",
+      "detail": {
+        "tests": 15,
+        "scope": "synthetic regression only",
+        "sha256": "abc74e1ce51162f1185f2cf8198167a3ceb980609d5eff0ab85e29cf552168c5"
+      }
+    },
+    {
+      "name": "Mock capture and analysis integrity",
+      "status": "PASS",
+      "detail": {
+        "path": "results/benchmarks/analysis/mock/20261214-001827-092402000/analysis_validation.json",
+        "runs": 1,
+        "records": 50,
+        "scope": "mock only",
+        "sha256": "367fcec54b51156e80a1f588a0757c75193b2c021e86867c04e9187c8e1bec19"
+      }
+    },
+    {
+      "name": "TFLite artifact fingerprints (not inference)",
+      "status": "PASS",
+      "detail": {
+        "fp32": {
+          "path": "models/acoustic/fp32_cnn_v1.tflite",
+          "bytes": 29472,
+          "sha256": "b628a952c8a9751cd2d8ba12053517cdacb60aee3faf79c6b3dc93fd6f8840bb"
+        },
+        "int8": {
+          "path": "models/acoustic/int8_cnn_v1.tflite",
+          "bytes": 13576,
+          "sha256": "d737deb6039f27c3b7c71accddf46579419d442be03355f4cc21e19a65c7694c"
+        }
+      }
+    },
+    {
+      "name": "TouchGFX simulator documentation and source",
+      "status": "PASS",
+      "detail": {
+        "tests": "42/42 user-reported in document, not rerun",
+        "documentation_sha256": "e63af0bc0171d850051c773d0bec15c6c48c5a9ad22a12dfb2f2d31ca7d0fada",
+        "scope": "simulator only"
+      }
+    },
+    {
+      "name": "Research palette",
+      "status": "PASS",
+      "detail": {
+        "colors": 28,
+        "sha256": "cdf6a9c3acf185e7fe826b0cfa5605d5f29484469c406e7398418a943b6b203e"
+      }
+    }
+  ],
+  "replay": {
+    "status": "PASS",
+    "samples": 50,
+    "feature_bytes": 390400,
+    "manifest_sha256": "b14a33a8e642dd5f422162423be7800014981c48028ef911c6080d794bafed1f",
+    "binary_sha256": "eb3a8507fc4b6091bcdc7418c2e3e9421bf700394c9f1e4a5b428359260d7562",
+    "source_sha256": {
+      "dataset/processed/test_features.npz": "bacba219e8566ea4b0a654dfd8208476a5a8d75e0cf605df579dba6bd786d5c7",
+      "dataset/processed/normalization.npz": "a328b7be83dd7bd862be779e6b5ed72f182b532ffda44f322c4102aaea2c82ad",
+      "dataset/processed/fan_manifest.csv": "560e9f3d0342be0acfa68344e99365e991d00cbf7b32f7269d21fb61739017af"
+    }
+  },
+  "pc_prediction": {
+    "status": "FAIL",
+    "error": "No local LiteRT/TFLite interpreter; use existing training environment or postpone --predict"
+  },
+  "audit_pass": false
+}
