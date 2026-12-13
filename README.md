@@ -2,14 +2,13 @@
 
 ### Real-Time and Resource-Aware Embedded Acoustic Intelligence
 
-!\[Status](https://img.shields.io/badge/Status-Offline%20RTOS%20validated-267A62?style=flat-square)
-!\[Platform](https://img.shields.io/badge/Platform-STM32F407-493F78?style=flat-square)
-!\[RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-405F87?style=flat-square)
-!\[AI](https://img.shields.io/badge/TinyML-FP32%20%7C%20INT8-B86A43?style=flat-square)
-!\[HMI](https://img.shields.io/badge/HMI-TouchGFX-A6587B?style=flat-square)
-!\[Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20Python-625F72?style=flat-square)
-!\[RTOS checks](https://img.shields.io/badge/RTOS%20offline%20checks-21%2F21-267A62?style=flat-square)
-!\[HMI tests](https://img.shields.io/badge/HMI%20simulator%20tests-42%2F42-267A62?style=flat-square)
+
+![Status](https://img.shields.io/badge/Status-Going%20on-90D5A5?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-STM32F407-3978C5?style=flat-square)
+![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-87CEEB?style=flat-square)
+![TinyML](https://img.shields.io/badge/TinyML-FP32%20%7C%20INT8-F4D35E?style=flat-square)
+![HMI](https://img.shields.io/badge/HMI-TouchGFX-E89AB9?style=flat-square)
+![Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20Python-B9A0E8?style=flat-square)
 
 ## Overview
 
@@ -204,7 +203,7 @@ These are selected sections from the Debug mock-backend firmware. The Flash and 
 
 **Evidence:** [Offline validation JSON](results/rtos/offline_validation.json) · [FreeRTOS technical documentation](docs/19_freertos_offline_validation.md).
 
-## TouchGFX human-machine interface — Step 10A
+## TouchGFX human-machine interface 
 
 The C++ PC simulator uses a shared Model-View-Presenter architecture and deterministic synthetic telemetry. It is designed at 800 × 480 pixels and operates independently of the physical STM32 board.
 
