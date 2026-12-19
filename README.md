@@ -17,7 +17,7 @@ AcousticSense RT compares FP32 and INT8 versions of a compact acoustic classifie
 
 **Across 24 hardware runs, INT8 met the deadline in all 600 observations. FP32 met it in 300 of 600.** All observed FP32 misses occurred at the 50% and 75% configured workloads.
 
-[Architecture](#5-system-architecture) · [Build instructions](#11-build--installation) · [Results](#15-results) · [Demonstration](#16-demonstration) · [Limitations](#18-limitations)
+[Architecture](#5-system-architecture) · [Results](#14-results) · [Demonstration](#15-demonstration) · [Limitations](#17-limitations)
 
 ![AcousticSense RT overview showing the last recorded INT8 prediction, anomaly history and timing](media/readme/overview.webp)
 
@@ -167,52 +167,7 @@ TinyML-STM32F4/
 
 This tree describes the working project. A public checkout may omit generated runtime files, model binaries, recordings, build archives and local captures. The full integrity audit requires the original evidence files.
 
-## 11. Build & Installation
-
-### Prepare the host
-
-Use Windows PowerShell with Git, Python, STM32CubeIDE, TouchGFX Designer and the matching ST AI runtime available. Run the following from the directory where you want to create a new checkout.
-
-```powershell
-git clone https://github.com/GhMaram/TinyML-STM32F4.git
-Set-Location TinyML-STM32F4
-py -3 -m venv .venv
-$py = ".\.venv\Scripts\python.exe"
-& $py -m pip install -r requirements.txt
-```
-
-For an existing checkout, start at the repository root and reuse the existing virtual environment. Calling its interpreter directly avoids PowerShell activation-script restrictions.
-
-### Build and flash the target
-
-1. In STM32CubeIDE, select **File → Import → General → Existing Projects into Workspace**. Select `firmware_rtos/TinyML_F407_RTOS`.
-2. Confirm the active project contains the intended AI runtime, matching network sources, model backend and 50 ordered replay inputs. If those local artifacts are absent, restore or generate them before building. See `tools/install_int8_backend.py` and `tools/install_fp32_backend.py`.
-3. For the RAM benchmark, follow `docs/23_hardware_ram_benchmark.md` and `docs/24_final_ram_audit.md`. Confirm the model, 25 MHz clock, configured load, 1,000 ms period and 100 ms deadline.
-4. Select **Project → Clean**, then **Build Project**. Connect the ST-LINK USB port and launch **Debug As → STM32 C/C++ Application** to flash the board.
-5. Resume from `main()`. Disable automatic debugger polling and avoid breakpoints during measurement. After completion, suspend the target, inspect `ac_bench_capture.meta` and export the capture. Preserve the matching ELF and MAP files before rebuilding.
-
-### Audit an existing campaign
-
-Run these commands with the plan, 24 captures, provenance files and matching build archives available locally.
-
-```powershell
-& $py tools\finalize_ram_benchmark.py --audit
-& $py tools\finalize_ram_benchmark.py --analyze
-```
-
-### Launch the recorded hardware demonstration
-
-The replay installer requires the complete original TouchGFX project, including its framework tools, and the preserved demonstration capture.
-
-```powershell
-& $py tools\install_hmi_hardware_replay.py --self-test
-& $py tools\install_hmi_hardware_replay.py --capture .\results\hmi_replay\capture.ram
-Get-ChildItem .\workspace\hmi_replay\AcousticSense_RT_HMI -Filter *.touchgfx
-```
-
-Open the listed project in TouchGFX Designer, select **Run Simulator**, then **Control → Start Replay**. If a replay copy already exists, open it directly or use a fresh installer output directory. The simulator can play the captured results with the board disconnected.
-
-## 12. System Workflow
+## 11. System Workflow
 
 1. **Prepare the data.** Select labeled fan recordings from the DCASE 2020 Task 2 development dataset. Split by machine ID before fitting normalization.
 2. **Extract features.** Process one-second, 16 kHz mono windows with a Hann window, 512-point FFT, 256-sample hop and 32 Mel bands. Each input contains 61 time frames × 32 bands.
@@ -232,7 +187,7 @@ Open the listed project in TouchGFX Designer, select **Run Simulator**, then **C
 
 The project uses supervised binary classification. The official DCASE task uses an unsupervised evaluation protocol. Timing repetitions reuse 50 inputs and do not constitute 1,200 independent test recordings.
 
-## 13. Testing & Validation
+## 12. Testing & Validation
 
 | Test scope | Reported outcome |
 | --- | --- |
@@ -246,7 +201,7 @@ The project uses supervised binary classification. The official DCASE task uses 
 
 The campaign audit checks ordered records, metadata, captured bytes, duplicate captures and build fingerprints. A run can pass the integrity audit even if every job misses its deadline. The operator remains responsible for verifying fresh starts and the firmware actually flashed.
 
-## 14. Performance Benchmarks
+## 13. Performance Benchmarks
 
 ### Model resource estimates
 
@@ -275,7 +230,7 @@ Percentages use the displayed estimates. Buffer and weight figures can overlap t
 
 In the **last sample of the INT8 demonstration** at 50% configured workload, inference took **41.991 ms**, response time was **42.108 ms**, and estimated CPU utilization was **53%**. These values describe one sample. The full campaign results below aggregate deadline outcomes.
 
-## 15. Results
+## 14. Results
 
 The H3 campaign used RAM logging with post-run ST-LINK extraction. Each configuration contains three runs of 50 jobs. The same 100 ms deadline applied throughout.
 
@@ -293,7 +248,7 @@ At 25 MHz, both variants met every observed deadline through 25% configured work
 
 For this timing requirement, the results favor INT8. Model selection also requires held-out classification metrics, particularly the cost of missed anomalies and false alarms.
 
-## 16. Demonstration
+## 15. Demonstration
 
 Open **Control**, select **Start Replay** and switch between **Overview** and **Real-Time**. The HMI reads recorded predictions in order. Stop and Reset affect local playback. The captured configuration stays fixed.
 
@@ -306,7 +261,7 @@ Open **Control**, select **Start Replay** and switch between **Overview** and **
 
 At sample 50, the Overview screen shows **ANOMALY**, score **0.941**, and **zero deadline misses**. Sample 1 has no CPU estimate. The HMI displays `--` for that reading and excludes it from CPU history.
 
-## 17. Technical Challenges
+## 16. Technical Challenges
 
 | Challenge | Implemented solution |
 | --- | --- |
@@ -317,7 +272,7 @@ At sample 50, the Overview screen shows **ANOMALY**, score **0.941**, and **zero
 | Missing conversion tools in the replay copy | Restore the TouchGFX framework tools, including their nested build directories |
 | Rounded scores can obscure a class decision | Preserve the firmware's class separately from its displayed score |
 
-## 18. Limitations
+## 17. Limitations
 
 - Audio comes from recordings. The benchmark excludes microphone acquisition and on-device Log-Mel extraction.
 - The HMI demonstrates recorded telemetry. Continuous board-to-PC streaming and remote experiment control remain unverified.
@@ -325,7 +280,7 @@ At sample 50, the Overview screen shows **ANOMALY**, score **0.941**, and **zero
 - No bare-metal baseline, live telemetry overhead comparison, physical power measurement or peak runtime RAM measurement is reported here.
 - Predicted classes use diagnostic argmax. The score is uncalibrated, and deadline compliance alone says nothing about classification accuracy.
 
-## 19. Future Improvements
+## 18. Future Improvements
 
 1. Report precision, recall, macro F1 and confusion matrices on the held-out machine for both CNN variants.
 2. Sweep intermediate workloads between 25% and 50% to locate the FP32 deadline transition more precisely.
@@ -333,7 +288,7 @@ At sample 50, the Overview screen shows **ANOMALY**, score **0.941**, and **zero
 4. Measure peak heap use, task stack headroom and energy per inference on the board.
 5. Integrate microphone acquisition and embedded feature extraction, then measure end-to-end response time.
 
-## 20. References & License
+## 19. References & License
 
 - [STM32F407VG datasheet](https://www.st.com/resource/en/datasheet/stm32f407vg.pdf) and [Discovery kit user manual UM1472](https://www.st.com/resource/en/user_manual/dm00039084-stm32f4discovery-kit-with-stm32f407vg-mcu-stmicroelectronics.pdf)
 - [FreeRTOS kernel documentation](https://www.freertos.org/Documentation/00-Overview) and [CMSIS-RTOS2 API](https://arm-software.github.io/CMSIS_6/latest/RTOS2/index.html)
