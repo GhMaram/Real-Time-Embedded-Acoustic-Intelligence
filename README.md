@@ -11,114 +11,101 @@
 
 ## 1. Project Overview
 
-Can an STM32F407 classify fan sounds within **100 ms** while a higher-priority task competes for CPU time?
+**How much competing CPU work can an acoustic classifier tolerate before it misses a 100 ms deadline?**
 
-AcousticSense RT compares FP32 and INT8 versions of a compact acoustic classifier under FreeRTOS. The study measures how precision and competing work affect response time and deadline compliance. It also compares the memory requirements estimated for each model.
+AcousticSense RT investigates this question using a compact industrial fan classifier on an STM32F407 running FreeRTOS at 25 MHz. Two versions of the same network, FP32 and INT8, process identical inputs while a higher-priority task competes for processor time.
 
-**Across 24 hardware runs, INT8 met the deadline in all 600 observations. FP32 met it in 300 of 600.** All observed FP32 misses occurred at the 50% and 75% configured workloads.
+> **Key finding** — At 50% and 75% configured workload, INT8 met the deadline on all 300 jobs across those two conditions. FP32 missed all 300. At 0% and 25%, both models met every observed deadline.
 
-[Architecture](#5-system-architecture) · [Results](#14-results) · [Demonstration](#15-demonstration) · [Limitations](#17-limitations)
+[Architecture](#3-system-architecture) · [Methodology](#5-research-methodology) · [Results](#9-results-and-discussion) · [Demonstration](#10-touchgfx-demonstration)
 
-![AcousticSense RT overview showing the last recorded INT8 prediction, anomaly history and timing](media/readme/overview.webp)
+## 2. Research Objectives
 
-*TouchGFX on Windows displays the final sample from a separate 50-record STM32 capture.*
+- Determine whether integer quantization changes deadline compliance under controlled scheduling interference.
+- Quantify the change in weight storage and estimated AI memory requirements.
+- Distinguish time spent in the inference backend from the full response time a periodic application experiences.
 
-## 2. Key Features
+## 3. System Architecture
 
-- Classify industrial fan recordings as normal or anomalous using a 6,154-parameter 1D CNN.
-- Run FP32 and full-integer INT8 inference on the same microcontroller using a fixed sequence of inputs.
-- Vary the competing workload while keeping the release period and response deadline constant.
-- Record timing, processor utilization estimates, prediction scores and deadline misses for each job.
-- Check capture integrity and firmware fingerprints before comparing runs.
-- Replay recorded results in a four-screen TouchGFX simulator with no physical display.
-
-## 3. Hardware Specifications
-
-| Component | Role in the prototype |
-| --- | --- |
-| STM32F407VGT6 | Executes the CNN and schedules four FreeRTOS tasks |
-| On-board ST-LINK | Programs the target and reads completed captures over SWD |
-| USB data cable | Connects the host to the board's ST-LINK interface and supplies power in the test setup |
-| Windows PC | Extracts features, builds firmware, audits results and runs TouchGFX |
-| Acoustic input | Recorded industrial fan audio. The benchmark uses precomputed feature tensors |
-| Sensors and actuators | No external microphone, physical fan, motor driver or actuator is required |
-| Display | PC simulator. No LCD or touchscreen is connected |
-
-## 4. Development Board
-
-| Specification | Value |
-| --- | --- |
-| Board family | STM32F4DISCOVERY, STM32F407VG Discovery kit |
-| Processor | Arm Cortex-M4F with single-precision FPU |
-| Maximum CPU clock | 168 MHz |
-| **CPU clock during the benchmark** | **25 MHz** |
-| Internal Flash | 1 MiB |
-| Main SRAM | 128 KiB |
-| Core-coupled memory | 64 KiB CCM RAM |
-| Timing sources | DWT cycle counter for elapsed time, TIM2 for runtime statistics, TIM6 for the HAL timebase |
-
-The reported deadline results apply to the 25 MHz configuration. The campaign did not measure performance at 168 MHz.
-
-## 5. System Architecture
+The PC prepares acoustic features and exports the two model variants. The board executes one variant at a time. After each run, the host retrieves the telemetry buffer over ST-LINK for analysis.
 
 ```mermaid
 flowchart TD
-    A["Recorded fan audio"] --> B["PC · Log-Mel extraction"]
-    B --> C["Train 1D CNN and export FP32 / INT8"]
-    B --> D["Freeze 50 ordered feature tensors"]
-    C --> E["STM32Cube AI Studio · model code and weights"]
-    subgraph Target["STM32F407 · FreeRTOS"]
-        R["ReplayTask"] --> J["Inference job queue"]
-        J --> I["InferenceTask"]
+    A["Recorded fan audio"] --> B["PC · Log-Mel features"]
+    B --> C["Train CNN and export FP32 and INT8"]
+    B --> D["Fixed sequence of 50 inputs"]
+    subgraph MCU["STM32F407 · FreeRTOS"]
+        R["ReplayTask"] -->|Job queue| I["InferenceTask"]
         W["WorkloadTask"] -.->|Preemption| I
-        I --> Q["Telemetry queue"]
-        Q --> T["CommTask"]
+        I -->|Telemetry queue| T["CommTask"]
         T --> M["RAM capture"]
     end
+    C -->|Model-specific firmware| I
     D --> R
-    E --> I
-    M -->|ST-LINK after completion| P["PC · decode and verify"]
+    M -->|Post-run SWD transfer| P["PC · Capture validation"]
     P --> F["Benchmark analysis"]
-    P --> H["TouchGFX hardware replay"]
+    P --> H["TouchGFX replay of a separate capture"]
 ```
 
-**The two replay stages serve different purposes.** The board reuses recorded inputs to execute real inference. The PC later replays recorded outputs to visualize what happened during a run.
+## 4. Hardware Platform
 
-## 6. Hardware Design
+| Component | Experimental configuration |
+| --- | --- |
+| Board and MCU | STM32F4 Discovery family · STM32F407VGT6 |
+| Processor | Arm Cortex-M4F with single-precision floating-point support |
+| Clock | **25 MHz during measurements** · 168 MHz device maximum |
+| On-chip memory | 1 MiB Flash · 128 KiB main SRAM · 64 KiB CCM RAM |
+| Instrumentation | DWT cycle counter for elapsed time · TIM2 for runtime statistics |
+| Capture interface | On-board ST-LINK over SWD |
+
+## 5. Research Methodology
+
+### Machine-independent evaluation
+
+The supervised classification study uses 1,875 labeled fan recordings from the DCASE 2020 Task 2 development dataset. Each machine ID appears in only one partition to reduce data leakage. Machine 06 is reserved for testing.
+
+| Partition | Machine IDs | Normal | Anomalous | Total |
+| --- | --- | ---: | ---: | ---: |
+| Training | 00, 02 | 200 | 766 | 966 |
+| Validation | 04 | 100 | 348 | 448 |
+| Test | 06 | 100 | 361 | 461 |
+| **Total** | **4 machines** | **400** | **1,475** | **1,875** |
+
+The project uses the available labels for supervised training. Its classification protocol differs from the official unsupervised DCASE challenge.
+
+### Acoustic representation
+
+Each one-second window of 16 kHz mono audio produces a **61 × 32 Log-Mel tensor**. The PC applies a Hann window, a 512-point FFT, a 256-sample hop and 32 Mel bands. Per-band normalization uses statistics fitted on the training partition only.
+
+Holding the input sequence fixed isolates inference and scheduling from audio acquisition and feature extraction.
+
+## 6. Neural Network and Quantization
+
+The 1D CNN has **6,154 trainable parameters**. Three convolutional stages learn temporal patterns across the Mel bands. Global average pooling reduces the final feature sequence to a compact representation for the two-class output.
 
 ```text
-Windows PC             Discovery board
-                       ┌─────────────────────────────────────┐
-USB data cable ───────►│ ST-LINK ── SWDIO ── PA13   STM32F407 │
-                       │         ├─ SWCLK ── PA14             │
-                       │         └─ Reset ── NRST             │
-                       └─────────────────────────────────────┘
+61 × 32 input
+  → Conv1D (16 filters, kernel 5) → MaxPool (2)
+  → Conv1D (24 filters, kernel 3) → MaxPool (2)
+  → Conv1D (32 filters, kernel 3)
+  → Global average pooling → Dense (2) → Softmax
 ```
 
-| Signal | Target pin | Function |
-| --- | --- | --- |
-| SWDIO | PA13 | Bidirectional debug data |
-| SWCLK | PA14 | Debug clock |
-| NRST | NRST | Target reset |
-| GND | GND | Shared electrical reference |
+### STM32Cube AI Studio estimates
 
-These connections are on the Discovery board. Use the ST-LINK USB connector with the on-board probe connected to the target. The benchmark transfers results after execution through the debugger. It requires no UART wiring.
+| Metric | FP32 | INT8 | Reduction |
+| --- | ---: | ---: | ---: |
+| Weight storage | 24 KB | 6 KB | 75.0% |
+| AI Flash | 32 KB | 25 KB | 21.9% |
+| AI RAM | 13 KB | 11 KB | 15.4% |
+| Activation buffers | 12 KB | 9 KB | 25.0% |
+| Multiply–accumulate operations | 229,784 | 227,608 | 0.95% |
 
-## 7. Firmware Architecture
+The INT8 model uses one quarter of the estimated weight storage. The estimated AI Flash reduction is smaller because weights account for only part of that footprint. The figures describe the AI component and exclude the rest of the application. Percentages use the displayed values.
 
-| Layer | Implementation | Responsibility |
-| --- | --- | --- |
-| Hardware support | STM32Cube HAL and CMSIS | Clock, timers, interrupts and processor registers |
-| Middleware | FreeRTOS, CMSIS-RTOS2 and ST AI runtime | Scheduling, communication and neural network execution |
-| Application | Acoustic application, experiment and workload modules | Job release, state transitions and controlled interference |
-| Inference | Model-specific FP32 or INT8 backend | Prepare input, execute the network and decode predictions |
-| Instrumentation | DWT, runtime counters and RAM logger | Measure timing and preserve telemetry for inspection |
+## 7. FreeRTOS Architecture
 
-The experiment manager tracks ready, running, stopped, completed and error states. Each firmware run uses one model backend. The application records the model identity with every prediction.
-
-## 8. RTOS Architecture
-
-FreeRTOS V10.3.1 uses preemptive scheduling with a 1 kHz tick. Higher CMSIS-RTOS2 priority values indicate higher scheduling priority.
+FreeRTOS V10.3.1 uses preemptive scheduling and a 1 kHz tick. The workload task runs at the highest application priority so it can interrupt inference. Higher CMSIS-RTOS2 priority values take precedence.
 
 | Task | Priority | Configured stack | Responsibility |
 | --- | ---: | ---: | --- |
@@ -132,107 +119,31 @@ FreeRTOS V10.3.1 uses preemptive scheduling with a 1 kHz tick. Higher CMSIS-RTOS
 - Consumers block while waiting for work. Critical sections protect shared experiment state and statistics.
 - The four configured task stacks total 9 KiB. FreeRTOS uses a 32 KiB heap with heap_4. Peak usage requires separate measurement.
 
-## 9. Technologies & Tools
+## 8. Experimental Evaluation
 
-| Area | Tools |
+The campaign crossed two model representations with four competing workload settings. Each repetition used the same ordered sequence of 50 feature tensors.
+
+| Experimental factor | Value |
 | --- | --- |
-| Firmware | C, STM32CubeIDE 1.18.1, STM32CubeMX, Arm GCC, GDB, ST-LINK |
-| Scheduling | FreeRTOS, CMSIS-RTOS2 |
-| Signal processing and ML | Python, NumPy, SciPy, TensorFlow, Keras, TensorFlow Lite |
-| Embedded inference | STM32Cube AI Studio and ST AI runtime |
-| Visualization | TouchGFX Designer, C++, Model–View–Presenter |
-| Analysis and version control | Python, Matplotlib, NDJSON, SHA-256, Git and GitHub |
+| Model representations | FP32 and INT8 |
+| Configured competing workload | 0%, 25%, 50%, 75% |
+| Repetitions | 3 per model and workload combination |
+| Job release period | 1,000 ms |
+| Response deadline | 100 ms |
+| Campaign size | **24 runs · 1,200 timed jobs · 150 jobs per condition** |
 
-## 10. Project Structure
+### Timing and capture
 
-```text
-TinyML-STM32F4/
-├── config/                      Experiment plans and acoustic configuration
-├── dataset/                     Local recordings and processed features
-├── ml/acoustics/                Dataset preparation, DSP and CNN scripts
-├── models/acoustic/             Model definitions and local model exports
-├── ai_studio/                   Local AI Studio exports and reports
-├── firmware/                    Earlier embedded development
-├── firmware_rtos/
-│   └── TinyML_F407_RTOS/        STM32CubeIDE FreeRTOS project
-├── hmi/AcousticSense_RT_HMI/    Original TouchGFX simulator project
-├── tools/                       Backend installation, capture, audit and replay
-├── results/
-│   ├── benchmarks_ram/          H3 run records, analysis and audit reports
-│   └── hmi_replay/              Separate TouchGFX demonstration evidence
-├── media/readme/                HMI screenshots and deadline chart
-├── docs/                        Design notes and validation procedures
-└── workspace/                   Local working copies, backups and replay project
-```
+- **Inference elapsed time** runs from backend entry to completion. It includes input copying, model execution, output handling and any preemption during that interval.
+- **Response time** starts at actual job release and ends at completion. It also includes time waiting for the inference task to run.
+- **Deadline miss** means response time exceeded 100 ms. A job completing at exactly 100 ms meets the deadline.
+- **CPU utilization** is estimated from FreeRTOS non-idle runtime. The workload percentages specify the competing task's configured demand.
 
-This tree describes the working project. A public checkout may omit generated runtime files, model binaries, recordings, build archives and local captures. The full integrity audit requires the original evidence files.
+The firmware records each result after timing the job. A 25,648-byte RAM buffer holds 50 telemetry frames and their metadata. Post-run extraction avoids debugger reads during measurement. Telemetry processing still consumes processor time.
 
-## 11. System Workflow
+The campaign audit accepted **24/24 runs and 1,200/1,200 valid records**. It checked sample order, capture consistency, duplicate captures across runs and build fingerprints. These are repeated timing observations of 50 inputs.
 
-1. **Prepare the data.** Select labeled fan recordings from the DCASE 2020 Task 2 development dataset. Split by machine ID before fitting normalization.
-2. **Extract features.** Process one-second, 16 kHz mono windows with a Hann window, 512-point FFT, 256-sample hop and 32 Mel bands. Each input contains 61 time frames × 32 bands.
-3. **Train and convert.** Train three Conv1D stages with 16, 24 and 32 filters, followed by global average pooling and a two-class output. Export FP32 and INT8 variants.
-4. **Deploy and execute.** Build a model-specific target image and release the same ordered sequence of 50 feature tensors under each workload.
-5. **Measure.** Timestamp job release, backend start and completion. Store the predicted class, score, timing, CPU estimate, validity and deadline flag.
-6. **Analyze and display.** Read the completed RAM buffer via ST-LINK, validate the records, compare repeated runs and replay a separate capture in TouchGFX.
-
-### Dataset split
-
-| Partition | Machine IDs | Normal | Anomalous | Total |
-| --- | --- | ---: | ---: | ---: |
-| Training | 00, 02 | 200 | 766 | 966 |
-| Validation | 04 | 100 | 348 | 448 |
-| Test | 06 | 100 | 361 | 461 |
-| **Total** | **4 machines** | **400** | **1,475** | **1,875** |
-
-The project uses supervised binary classification. The official DCASE task uses an unsupervised evaluation protocol. Timing repetitions reuse 50 inputs and do not constitute 1,200 independent test recordings.
-
-## 12. Testing & Validation
-
-| Test scope | Reported outcome |
-| --- | --- |
-| Dataset validation | Audio format, sampling rate, machine separation and exact cross-split duplicate checks passed |
-| Offline FreeRTOS checks | 21/21 source and ELF checks passed |
-| Collector and statistical analysis | 8/8 collector tests and 15/15 analysis tests passed |
-| Offline integration | 9/9 integration tests and 7/7 audit checks passed |
-| Original HMI | 42 functional cases covering controls, navigation, graphs and boundaries |
-| Hardware stress tests | 24/24 runs accepted, 1,200/1,200 valid records |
-| Hardware replay | 15/15 parser self-tests and 5/5 capture integrity checks passed |
-
-The campaign audit checks ordered records, metadata, captured bytes, duplicate captures and build fingerprints. A run can pass the integrity audit even if every job misses its deadline. The operator remains responsible for verifying fresh starts and the firmware actually flashed.
-
-## 13. Performance Benchmarks
-
-### Model resource estimates
-
-STM32Cube AI Studio estimates apply to the AI component. Total linked firmware usage also includes the runtime, application, replay inputs and instrumentation.
-
-| Metric | FP32 | INT8 | Reduction |
-| --- | ---: | ---: | ---: |
-| Weight storage | 24 KB | 6 KB | 75.0% |
-| AI Flash | 32 KB | 25 KB | 21.9% |
-| AI RAM | 13 KB | 11 KB | 15.4% |
-| Activation buffers | 12 KB | 9 KB | 25.0% |
-| Multiply–accumulate operations | 229,784 | 227,608 | 0.95% |
-
-Percentages use the displayed estimates. Buffer and weight figures can overlap the reported AI totals.
-
-### Hardware timing and instrumentation
-
-| Metric | Definition or observation |
-| --- | --- |
-| Inference elapsed time | Backend start to completion, including input copying, output handling and preemption |
-| Response time | Actual job release to completion, including queueing |
-| Deadline miss | Response time strictly greater than 100 ms |
-| CPU utilization | Estimated from FreeRTOS non-idle runtime, separately from the configured competing workload |
-| RAM logger | 25,648 bytes for 12 metadata words and 50 frames of 512 bytes each |
-| Power and energy | Unmeasured. No energy-saving claim is made |
-
-In the **last sample of the INT8 demonstration** at 50% configured workload, inference took **41.991 ms**, response time was **42.108 ms**, and estimated CPU utilization was **53%**. These values describe one sample. The full campaign results below aggregate deadline outcomes.
-
-## 14. Results
-
-The H3 campaign used RAM logging with post-run ST-LINK extraction. Each configuration contains three runs of 50 jobs. The same 100 ms deadline applied throughout.
+## 9. Results and Discussion
 
 ![Deadline misses out of 150 per setting. FP32 missed every deadline at 50 and 75 percent load. INT8 recorded no misses.](media/readme/deadline-misses.png)
 
@@ -244,51 +155,38 @@ The H3 campaign used RAM logging with post-run ST-LINK extraction. Each configur
 | 75% | 150 / 150 | 0 / 150 |
 | **All tested conditions** | **300 / 600 (50%)** | **0 / 600 (0%)** |
 
-At 25 MHz, both variants met every observed deadline through 25% configured workload. At 50% and 75%, only INT8 met the deadline. The four tested settings leave the exact FP32 transition point between 25% and 50% unresolved.
+**The timing difference emerged under contention.** At 25% configured workload, each model completed all 150 jobs within the deadline. At 50%, FP32 missed all 150 deadlines while INT8 still met every deadline. The same pattern held at 75%. More measurements between 25% and 50% would help locate where FP32 begins to miss deadlines.
 
-For this timing requirement, the results favor INT8. Model selection also requires held-out classification metrics, particularly the cost of missed anomalies and false alarms.
+**Precision affected storage far more than operation count.** The estimated weight footprint fell by 75%, while the reported multiply–accumulate count changed by less than 1%. An operation count alone cannot explain the observed deadline behavior. Profiling the kernels and time spent preempted would help separate those effects.
 
-## 15. Demonstration
+For the tested 25 MHz configuration, INT8 is the stronger candidate for meeting the timing requirement. A deployment decision also needs held-out accuracy and false-alarm measurements.
 
-Open **Control**, select **Start Replay** and switch between **Overview** and **Real-Time**. The HMI reads recorded predictions in order. Stop and Reset affect local playback. The captured configuration stays fixed.
+## 10. TouchGFX Demonstration
 
-| AI Models | Real-Time |
+The PC interface replays a separate 50-job INT8 capture collected at 50% configured workload. Playback preserves the firmware's class decision, score and measured durations. Start, Stop and Reset affect the PC display only.
+
+| Overview | AI Models |
 | --- | --- |
-| ![FP32 and INT8 resource estimates](media/readme/models.webp) | ![Inference history, CPU estimates and deadline status](media/readme/timing.webp) |
-| AI Studio estimates for both models | Recorded timing and CPU history |
+| ![Final anomaly prediction and score history](media/readme/overview.webp) | ![AI Studio resource estimates by precision](media/readme/models.webp) |
+| **Real-Time** | **Control** |
+| ![Measured timing and estimated CPU utilization](media/readme/timing.webp) | ![Fixed INT8 settings and completed 50-job replay](media/readme/control.webp) |
 
-![Completed replay showing INT8, 50 percent configured workload and 50 of 50 samples](media/readme/control.webp)
+The final job produced an **anomaly** prediction with a score of **0.941**. Its inference time was 41.991 ms, response time was 42.108 ms and estimated CPU utilization was 53%. The display rounds both times to two decimal places. The first job lacked a CPU reading, so the graph omits that point.
 
-At sample 50, the Overview screen shows **ANOMALY**, score **0.941**, and **zero deadline misses**. Sample 1 has no CPU estimate. The HMI displays `--` for that reading and excludes it from CPU history.
+## 11. Limitations and Future Research
 
-## 16. Technical Challenges
-
-| Challenge | Implemented solution |
+| Current evidence boundary | Next experiment |
 | --- | --- |
-| Comparing precision under scheduling interference | Reuse the same feature order, period and deadline across models and repeat each condition three times |
-| Debugger-assisted streaming interrupted capture | Store the full run in RAM and read it after completion |
-| Duplicate or mislabeled experiments | Check model identity, sequence, dump hashes and build provenance, then repeat suspect runs |
-| TouchGFX graph clipped measured latency | Expand the inference axis to accommodate recorded values and use explicit integer grid intervals |
-| Missing conversion tools in the replay copy | Restore the TouchGFX framework tools, including their nested build directories |
-| Rounded scores can obscure a class decision | Preserve the firmware's class separately from its displayed score |
+| Timing covers inference on precomputed features | Add microphone capture and on-device DSP, then measure end-to-end latency |
+| Three repetitions per condition at one clock frequency | Increase repetitions, vary clock speed and sample intermediate workloads |
+| No observed INT8 misses in 600 jobs | Evaluate additional interference patterns and bound response time analytically |
+| Diagnostic class decisions with uncalibrated scores | Compare held-out recall, macro F1 and false-alarm rates for each precision |
+| Model memory estimates and configured stack sizes | Measure linked firmware footprint, peak stack and heap use, and energy per inference |
+| Recorded HMI playback | Compare RAM logging with live serial telemetry and quantify monitoring overhead |
 
-## 17. Limitations
+The observed deadline outcomes apply to this experiment. They do not establish a worst-case execution-time guarantee.
 
-- Audio comes from recordings. The benchmark excludes microphone acquisition and on-device Log-Mel extraction.
-- The HMI demonstrates recorded telemetry. Continuous board-to-PC streaming and remote experiment control remain unverified.
-- Observed timings apply to the tested firmware, clock and workloads. They provide no proven worst-case execution-time bound.
-- No bare-metal baseline, live telemetry overhead comparison, physical power measurement or peak runtime RAM measurement is reported here.
-- Predicted classes use diagnostic argmax. The score is uncalibrated, and deadline compliance alone says nothing about classification accuracy.
-
-## 18. Future Improvements
-
-1. Report precision, recall, macro F1 and confusion matrices on the held-out machine for both CNN variants.
-2. Sweep intermediate workloads between 25% and 50% to locate the FP32 deadline transition more precisely.
-3. Compare bare-metal and FreeRTOS builds, then quantify the overhead of serial logging and live HMI updates.
-4. Measure peak heap use, task stack headroom and energy per inference on the board.
-5. Integrate microphone acquisition and embedded feature extraction, then measure end-to-end response time.
-
-## 19. References & License
+## 12. References
 
 - [STM32F407VG datasheet](https://www.st.com/resource/en/datasheet/stm32f407vg.pdf) and [Discovery kit user manual UM1472](https://www.st.com/resource/en/user_manual/dm00039084-stm32f4discovery-kit-with-stm32f407vg-mcu-stmicroelectronics.pdf)
 - [FreeRTOS kernel documentation](https://www.freertos.org/Documentation/00-Overview) and [CMSIS-RTOS2 API](https://arm-software.github.io/CMSIS_6/latest/RTOS2/index.html)
