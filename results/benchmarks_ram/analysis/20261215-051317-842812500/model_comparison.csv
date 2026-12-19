@@ -1,0 +1,9 @@
+evidence_source,condition,metric,matched_repetitions,fp32,int8,int8_reduction_pct
+hardware,RTOS 0% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,infer_ms_mean,3,73.35063333333333,21.801246666666664,70.27803895353779
+hardware,RTOS 0% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,response_ms_mean,3,73.4714,21.92224,70.16221277939444
+hardware,RTOS 25% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,infer_ms_mean,3,96.08848666666667,26.812513333333335,72.0960187183022
+hardware,RTOS 25% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,response_ms_mean,3,96.2102,26.934093333333333,72.00495027207788
+hardware,RTOS 50% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,infer_ms_mean,3,143.92819333333333,41.89214666666667,70.89371741806991
+hardware,RTOS 50% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,response_ms_mean,3,144.05034666666666,42.01404,70.83378070778217
+hardware,RTOS 75% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,infer_ms_mean,3,300.23753999999997,89.40406666666667,70.22222248867791
+hardware,RTOS 75% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,response_ms_mean,3,300.35889333333336,89.52752666666667,70.1931493776978

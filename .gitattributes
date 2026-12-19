@@ -1,0 +1,2 @@
+results/benchmarks_ram/** -text
+results/hmi_replay/** -text

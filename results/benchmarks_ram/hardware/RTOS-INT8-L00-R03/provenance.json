@@ -1,0 +1,33 @@
+{
+  "capture_mode": "H3 RAM logging + post-run ST-LINK dump; no serial or HMI",
+  "operator_note": "Operator must confirm ELF was flashed, no debugger polling or breakpoints during run",
+  "meta": [
+    1094926905,
+    50,
+    0,
+    25000000,
+    1000,
+    100,
+    50,
+    1,
+    50,
+    0,
+    0,
+    50
+  ],
+  "sha256": {
+    "elf": "67926c61e0ab7bfa04b5a015d59d4d9d3c5ae0c2b8f5665cc6fe4085e2e2df68",
+    "map": "7260ae29250b4b917e34cf7be181caf73a22244034070dee485984a3ecad0e77",
+    "network_header": "290772de3e22b9b19b4213bb5959145fb7e5c6bc337b8e169edcdad58c5f7f86",
+    "network_source": "54c44266dab179f0053314a2c0706a5ad23458ea1724953fcc5036362669ee41",
+    "network_data": "48d9aeb8f8b8315c844ac51aa317e6f9c5083676ea7a570cc31ea00696028c3b",
+    "runtime": "8aad5a66719065414b8a628f4608355914856e6d526bc74084ceef5bd54b7ada",
+    "inference": "65746831faf7d4e657808dc801e96dcd1536ebf53bc8496c1a0552b9ef8452e5",
+    "app": "bc3bb8900b7c387708020d0c3f082a0c134b95e05e03383ad635bce0b66ee611",
+    "replay_source": "11f5651cc5100811f23560f35050cb20d56f6c61c23e02f9fb66d67a8a67d012",
+    "feature_manifest": "b14a33a8e642dd5f422162423be7800014981c48028ef911c6080d794bafed1f",
+    "fp32_corpus": "eb3a8507fc4b6091bcdc7418c2e3e9421bf700394c9f1e4a5b428359260d7562"
+  },
+  "dump_sha256": "a571a963ade553e6dd01f84402ab6b1f91ff4e4b1d63b734ef191bf936168eac",
+  "decision": "diagnostic argmax; not calibrated threshold"
+}

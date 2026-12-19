@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "evidence_source": "hardware",
+  "analysis_pass": true,
+  "hardware_validation": "not established by analyzer",
+  "plan_sha256": "3139c2b198ecd862b017e4630e5d2ddba17c0b3de358cc04b7e3f040d6b67568",
+  "palette_sha256": "cdf6a9c3acf185e7fe826b0cfa5605d5f29484469c406e7398418a943b6b203e",
+  "analyzer_sha256": "d42405472545afd4e6b7dee8c06aebf939d384b320af6f6f0671e4092fa24423",
+  "collector_sha256": "27961ad45549411bfd855b7c94203650e7e75b6482c1643dce52735262357fa5",
+  "planned_runs": 24,
+  "analyzed_runs": 24,
+  "accepted_records": 1200,
+  "planned_records": 1200,
+  "complete_campaign": true,
+  "matched_comparisons": 8,
+  "latest_per_run_mock": false,
+  "input_captures": [
+    {
+      "run_id": "RTOS-FP32-L00-R01",
+      "directory": "RTOS-FP32-L00-R01",
+      "sha256": {
+        "raw.ndjson": "d5d862470bda5cea61aaac54c3345990f1a029f31566f296fffb9af2f5f8b47e",
+        "telemetry.csv": "b22e148847848f4105a630e2380b7dd1da49a20b34958b73a2ec0615cb32c1e4",
+        "summary.json": "697c4f4cd5f9834a516e2e2e7eff8a3b5efb02834c104b20b30b5c15d4a7e6dd"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L00-R02",
+      "directory": "RTOS-FP32-L00-R02",
+      "sha256": {
+        "raw.ndjson": "c0c95a7726f9678c003ae6dad3a1274a203ba6b11860ae99329eb1c0049c2d5e",
+        "telemetry.csv": "f0ba3c7a0ef3f50bd2958608ddf71f6f13867c264e2cd048a206b8f032cc27bd",
+        "summary.json": "a38993d57ea3a187d0ca9da76d38beac0f6f0317cda15866779c57e476c6b77e"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L00-R03",
+      "directory": "RTOS-FP32-L00-R03",
+      "sha256": {
+        "raw.ndjson": "7a3d48d828f6a86e8f5d133a2502ee18f7e9ce94a92ff8d6ecdce7fb29203f2b",
+        "telemetry.csv": "c4d2372262043b6168323903ce5228032bb80dbc8f062c25b99517ea2a237930",
+        "summary.json": "314e8076aea478c89a3a0d564e5e43569edca5275ac84181cf16c2162be308ba"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L25-R01",
+      "directory": "RTOS-FP32-L25-R01",
+      "sha256": {
+        "raw.ndjson": "9dbb83b76e09a94763b3b281b12e7ed0a4a9ec0c1742eafbc820a166469888bf",
+        "telemetry.csv": "ab1287d725ea69c519af9eb7aad03e4634b77b296d7240bc6db00c402663e1d7",
+        "summary.json": "465a55e4664df97237bdb7fb09f70f8047bfbabd2c5e857eb2e141a2ea591551"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L25-R02",
+      "directory": "RTOS-FP32-L25-R02",
+      "sha256": {
+        "raw.ndjson": "577e94a37c6b0d234b9803b5e3d04836792407439954fc052d72f5e2b15af85c",
+        "telemetry.csv": "1a797c0c78926e5dc784dfd8df77ebb98865b65558d658fab858ae74949613fe",
+        "summary.json": "156808a3f84f5ecfa1ce22fba88774ac2d18c226c579a2309875d2957b26376b"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L25-R03",
+      "directory": "RTOS-FP32-L25-R03",
+      "sha256": {
+        "raw.ndjson": "3a7a24acb13c2533a4e6a471fd113ea1fc28363498cfefc02a0cd6553499c47f",
+        "telemetry.csv": "ec0cca1857744b1039daf37e1edcff9613b5702de8ec9c29990036a07bff2350",
+        "summary.json": "68903ba015a75f0696bed3b46a2cabfa4cf89ae815ee036ff1982e9ae32a5c05"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L50-R01",
+      "directory": "RTOS-FP32-L50-R01",
+      "sha256": {
+        "raw.ndjson": "6962786b6f5ab752789a3468671a668a7067a41651a14c8ad2beed4929a50504",
+        "telemetry.csv": "0fdd8f6e3e1dbc78a993006875b88564b471fc856d69d1ccbb6fef2ba05454e4",
+        "summary.json": "2d957fb33208f4c9d8d708311abe5022f422141f1b023f7dfa2f88be5752c85c"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L50-R02",
+      "directory": "RTOS-FP32-L50-R02",
+      "sha256": {
+        "raw.ndjson": "810534e00f024512ed8f330ca07e5cf3e4d8c85280ed8388bb72ea6c6f67736a",
+        "telemetry.csv": "acd5e0c347722c902417e5227d5054c1a56030f3d960575c8556162e86321fbe",
+        "summary.json": "ab93c1fecefd4f37bad140217fff854dfefb74755a750063c9dd9792f5cac07f"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L50-R03",
+      "directory": "RTOS-FP32-L50-R03",
+      "sha256": {
+        "raw.ndjson": "ca57c66bb66c6c66505fb154a4c1cd58e3d6722a5e78c5abf3f4edddaba75af6",
+        "telemetry.csv": "2887520d74d8c870a691534cddd51a4090e44a263244ed88b141d361bc2c4372",
+        "summary.json": "f9126638695155d9af044d780f8da0322249588014a8b4d8b892c5849d05f2e9"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L75-R01",
+      "directory": "RTOS-FP32-L75-R01",
+      "sha256": {
+        "raw.ndjson": "f6b2bb3735cc5512cf01c49e73af27ab65d82b4f54d3cee3b733b76af510fd45",
+        "telemetry.csv": "f968c853da3ae81dc832d4b5d121c7d56517de19dd301ad1b41b6b6de6f42bdb",
+        "summary.json": "6ef8cf44368a52207a3fc7f07ba7fad15044fca21497b3586ad09e2437f19caa"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L75-R02",
+      "directory": "RTOS-FP32-L75-R02",
+      "sha256": {
+        "raw.ndjson": "97afc985c183adad9a84f723277573aa850704e1b1485afdb26196b1cd520127",
+        "telemetry.csv": "b4aad2c64e3b60bcf0db8cecee1aa3250439c3580ec3e272eccd1a67833b45a2",
+        "summary.json": "6b924bd001e517f62f90917f90ecde1d646669421200b1ea4fe69e1865526362"
+      }
+    },
+    {
+      "run_id": "RTOS-FP32-L75-R03",
+      "directory": "RTOS-FP32-L75-R03",
+      "sha256": {
+        "raw.ndjson": "dbf41f32823dd45ad0e3244a39291f75e56ed997de78793210d987fa3bc32632",
+        "telemetry.csv": "62d1ebf6c534df1831d74ce0eeb1ad81530c8a5d801419c7a2b0f75508655ced",
+        "summary.json": "e0289fa8ddf28e59d6a8e6bd9b3568851813504fc891063cb18c3b77c232c23e"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L00-R01",
+      "directory": "RTOS-INT8-L00-R01",
+      "sha256": {
+        "raw.ndjson": "3c1125b763969ec4d92a86ff096c9b025a57ba38614f0d4a13e854561991e047",
+        "telemetry.csv": "337dde77cb60c1d2683e08a17f91def3dcf73f0adafadd2999be71cf974c5943",
+        "summary.json": "da9ee238cb71869d64f46cbedf04de358e8eff6b419f0329d1f757bb9527f3ab"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L00-R02",
+      "directory": "RTOS-INT8-L00-R02",
+      "sha256": {
+        "raw.ndjson": "2d06df67d1b05e2b9045094bfb26cf7058775d30e42db1f3886564d7fabc49da",
+        "telemetry.csv": "9af4a753993ec17f21b84a3ea770adbe8030c9b23d69eef1fb19e7d43396472c",
+        "summary.json": "62519225b66b822df9ef2431bb4c6ab5624f4af0e0a7aa187887dafe4b524dce"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L00-R03",
+      "directory": "RTOS-INT8-L00-R03",
+      "sha256": {
+        "raw.ndjson": "6471590c7bfa13fbbf79e23ee5dfc0b25eb183f342dc8fb292cf9ac63957a455",
+        "telemetry.csv": "a0f50a452c42f1b2d389f9475a77698cca9de4cbf4ae3e171b2e465af0a0a4ca",
+        "summary.json": "0df3c4f9016ff46acaa690d66d152cae5a65d615d31402e7c59af6348d0a73f4"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L25-R01",
+      "directory": "RTOS-INT8-L25-R01",
+      "sha256": {
+        "raw.ndjson": "171187db916921a2167535131dd27f8b8b452e222d9d30722172dd805f4033be",
+        "telemetry.csv": "1f5d85f5dfb8f91e163ef4e323dcc7fceeb73d2cda177c2a62a7ae9f96c9a044",
+        "summary.json": "d1f145e45c01b6c9018cf2886bdb8a38aadaa557cab236bd7325e18b1f6cb5d3"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L25-R02",
+      "directory": "RTOS-INT8-L25-R02",
+      "sha256": {
+        "raw.ndjson": "3c985f1d449cc3cb44dbe007b05f03934e5d0328b2352381ea49f012f4550196",
+        "telemetry.csv": "0c1f4a00ccd9555a7fbb24f28ed64f8ed78d1318520e414d26fcb6433b04f5e2",
+        "summary.json": "ee94ac2e34b344e922fcd37508b93ab207a2b343967130258f8f3f03ac9ff403"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L25-R03",
+      "directory": "RTOS-INT8-L25-R03",
+      "sha256": {
+        "raw.ndjson": "1d41abdd6ad6893725b7639d2d3e220942eba460b0518cd6ae7bab1adf43cdd9",
+        "telemetry.csv": "2d8f629aab87b23db0357b3c17e7e66c941b12e40e16ec759ca32fb260b8bd20",
+        "summary.json": "2cebacc6e624a717fb6fb9ad0590061f7bc4729209c34553d9704e6e5109c2a1"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L50-R01",
+      "directory": "RTOS-INT8-L50-R01",
+      "sha256": {
+        "raw.ndjson": "b0f21cddc342e91880753780614307e15297e9b218194cdf5834061d7eebcff6",
+        "telemetry.csv": "d0413b2a30129383ac6d1e81b0506827e63c04b61cee05347d2e6f0f1911ff64",
+        "summary.json": "2f3d5dea825d1d533639a6939d526be150a5feedea875c6e013ff3dcbc091906"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L50-R02",
+      "directory": "RTOS-INT8-L50-R02",
+      "sha256": {
+        "raw.ndjson": "a5f7a17bd532744f588ab93174ed514c16accf88971bed3d5f4c0d9871892bb4",
+        "telemetry.csv": "f64d6799768b2d1bf17a4d0b46e73beb4697910ac3bc947614d2292619e2d87a",
+        "summary.json": "a797c5fbc102280271a42003834064bc9bbf6a670591265d0f0603a2731fbe5f"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L50-R03",
+      "directory": "RTOS-INT8-L50-R03",
+      "sha256": {
+        "raw.ndjson": "12a1f993a7ce9e39b103107c0b415e4fcf7d482f5804ac1d2c44ddff06711a35",
+        "telemetry.csv": "81c9c069e54fafd381a63e969bf33cf28639c68344e6d618bb52dca2f55abe8d",
+        "summary.json": "c78c8e01747d79eb6c0f7004992a7ced549a7e436692af0bce806ecd2fc58862"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L75-R01",
+      "directory": "RTOS-INT8-L75-R01",
+      "sha256": {
+        "raw.ndjson": "ff6a8e4f6f3857f6591cc1e304cbaf0146f17fa2ee334ea109c72412d6f342f4",
+        "telemetry.csv": "9f3ce157f069e472115261147ad91ee657635a102b70b3634fcceed06181f911",
+        "summary.json": "32c334930d206a6b58fbbf45a9f6eaf64d04bf535cebbaacf5b1b83bef8ad097"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L75-R02",
+      "directory": "RTOS-INT8-L75-R02",
+      "sha256": {
+        "raw.ndjson": "7c0aa35556e3fd3fc2108f5dab6f81df5f71f7852565b59127716230f9081b50",
+        "telemetry.csv": "e90a2ae85dc27966969a39fd8c89d976f60cbf7a5489a01db42e823ff4299725",
+        "summary.json": "5918801f733eab2d32e9ef0db1f23e7bf18ac3f75586a52c02e8d98bd8332cd8"
+      }
+    },
+    {
+      "run_id": "RTOS-INT8-L75-R03",
+      "directory": "RTOS-INT8-L75-R03",
+      "sha256": {
+        "raw.ndjson": "50c486db8e8fd163e616594aa00997abd834ab7ce3c91d120cf1cb76a615b12f",
+        "telemetry.csv": "08f6a29b70ff50e143189b5bcf5cb6b9f7580993277ba0ffe3abb5942c5f4789",
+        "summary.json": "d7353cf639c769597a0d8b1ef609d4ad28eb0f257e5bb62bbb767bf5c0ae4601"
+      }
+    }
+  ],
+  "figures": [
+    "trace_RTOS-FP32-L00-R01",
+    "trace_RTOS-FP32-L00-R02",
+    "trace_RTOS-FP32-L00-R03",
+    "trace_RTOS-FP32-L25-R01",
+    "trace_RTOS-FP32-L25-R02",
+    "trace_RTOS-FP32-L25-R03",
+    "trace_RTOS-FP32-L50-R01",
+    "trace_RTOS-FP32-L50-R02",
+    "trace_RTOS-FP32-L50-R03",
+    "trace_RTOS-FP32-L75-R01",
+    "trace_RTOS-FP32-L75-R02",
+    "trace_RTOS-FP32-L75-R03",
+    "trace_RTOS-INT8-L00-R01",
+    "trace_RTOS-INT8-L00-R02",
+    "trace_RTOS-INT8-L00-R03",
+    "trace_RTOS-INT8-L25-R01",
+    "trace_RTOS-INT8-L25-R02",
+    "trace_RTOS-INT8-L25-R03",
+    "trace_RTOS-INT8-L50-R01",
+    "trace_RTOS-INT8-L50-R02",
+    "trace_RTOS-INT8-L50-R03",
+    "trace_RTOS-INT8-L75-R01",
+    "trace_RTOS-INT8-L75-R02",
+    "trace_RTOS-INT8-L75-R03",
+    "inference_mean",
+    "response_p95",
+    "response_variability",
+    "cpu_utilization",
+    "deadline_misses",
+    "campaign_coverage"
+  ],
+  "figure_files": 60,
+  "output_sha256": {
+    "campaign_coverage.csv": "dd1bf2666ea4c544e3c7969c481250e546024a1d7c3bde90dd9d6c1aaf552323",
+    "condition_statistics.csv": "2465638577054e8a5062a4853b0ba99799b5951ca02e02912e6ec1d2b8db667b",
+    "figures/campaign_coverage.png": "bc6218562e196c40e80e7e33e5a7d15bf7d8de77d6a4abb877467cd47ef4fab9",
+    "figures/campaign_coverage.svg": "7fbdf6049f570f6c9ab141a7cfbc9e21ca84dac471b97c5023b0f3c166e4421f",
+    "figures/cpu_utilization.png": "424460d8774a25d9e81fb659b2774bf0779be2c73863c53b16d2e7c39f9cd7b1",
+    "figures/cpu_utilization.svg": "dac1afd21e355c429b13cd147a003fa95616b8eba6252ec0d9d7af1f2dfb7e6b",
+    "figures/deadline_misses.png": "287384bd5c60e1d56e547ebce8e3f72278f6e0422f018c74d8e05d99c55c0d5c",
+    "figures/deadline_misses.svg": "a007beb12ea2556b12a705490058fdf07be50708668adca44f30396ee7f7578c",
+    "figures/inference_mean.png": "540ac2848e4d75ef8644bea49da59a86641e0a10609f14a69f2688d8d55c637f",
+    "figures/inference_mean.svg": "b6f666fbf3e9b7699fdf0b980509006f97740cf19a028f9751f1b5b6df977cd1",
+    "figures/response_p95.png": "e6b6848592c8d5ac54c0fe33dbab2926dd8588a9c0c5532ffbb2b9f46e4e9a65",
+    "figures/response_p95.svg": "16ad277485490bf6d6ccac56f0b2c835b1eb5ae709cd5c287c60d54e54022d48",
+    "figures/response_variability.png": "1231338bdb0ae60f0028441e5803ebf55be2da934744cff8ea0af50db438d101",
+    "figures/response_variability.svg": "04bf736c4e8a8553587a1e14d0788a94d8e36bb6ed531a51ccb44467dbb5e837",
+    "figures/trace_RTOS-FP32-L00-R01.png": "ee506e554fca3b700cbf4a72b0f4ed358f886fa217f26bc66ddf3852b06110d9",
+    "figures/trace_RTOS-FP32-L00-R01.svg": "4c1af60830f61c16c80855463e0d16ce7649c0332199e4680baebf775cf4ac9c",
+    "figures/trace_RTOS-FP32-L00-R02.png": "d383e61e7153ffa9642c423e3e0ea7a0468e73d74c63824ed10be212c0e60726",
+    "figures/trace_RTOS-FP32-L00-R02.svg": "5b637f84e5dc997167c538d6fa3751ed83d2c35993d040e643d28cf8987313be",
+    "figures/trace_RTOS-FP32-L00-R03.png": "2b02e84e755c45bd692bcda4867ba9d5d6b85f18795618b66fd48d8e01bec2ce",
+    "figures/trace_RTOS-FP32-L00-R03.svg": "f0adc9cbadeb8c704c3c89b9fef4b47ab4ef2eda61be4053f87f61f6b038e588",
+    "figures/trace_RTOS-FP32-L25-R01.png": "cdf7b09e6d334a4a6dd2115ad35dfc944c9f137291977a3ddea172263cc23af6",
+    "figures/trace_RTOS-FP32-L25-R01.svg": "b0f971de7f10b9113c220453ad75fc93f8209668b0ffdd18bcac3900cbeb013f",
+    "figures/trace_RTOS-FP32-L25-R02.png": "9e425998205c8196e2421beaa189ea69f8b788d4d848205858d213a0f08cb69a",
+    "figures/trace_RTOS-FP32-L25-R02.svg": "368bba763b9511ae9ddc63b4c888e4fcff9dc649348ef14c902096fc901db51d",
+    "figures/trace_RTOS-FP32-L25-R03.png": "78136742c91a2eed7da093c0e024bc37d0b022dafae7259e67bc39fe02452262",
+    "figures/trace_RTOS-FP32-L25-R03.svg": "5f3954b33161fd6b353a235f15ce9a35e6dba4a2595d104974578821eba12fa3",
+    "figures/trace_RTOS-FP32-L50-R01.png": "0e6d0989d516f155d07086f83515db6f0ca1f3fee12f6cdca49aa1c870642b54",
+    "figures/trace_RTOS-FP32-L50-R01.svg": "f3f1626c13ac0abdb94164fc5b1a80b0355426929a2a864880f51f90df0725fd",
+    "figures/trace_RTOS-FP32-L50-R02.png": "15a60536924870221b6e9425de2b1d91e5e8e805522fec93a412720ba7fe4b94",
+    "figures/trace_RTOS-FP32-L50-R02.svg": "4d8275e309df44975438e551e2b328070e50fd8c23fe74ee76b8a36f36c9262c",
+    "figures/trace_RTOS-FP32-L50-R03.png": "6ffcd78adad98056bbfb34509bc982393d8804b218505a63415b54642421f3a7",
+    "figures/trace_RTOS-FP32-L50-R03.svg": "74194d7851eb0e5548997ee8a9f3cb809e58c9c9468a70fce9fc5ba12428a5f1",
+    "figures/trace_RTOS-FP32-L75-R01.png": "c9f7de39ce050f2014bd7c2db33b272c388485357c7d8136f73eb06c2e6b1312",
+    "figures/trace_RTOS-FP32-L75-R01.svg": "e7f4e2878374238117aad43f2fe7a50c6a09083d0e56ddd2b907acf5e613e0d8",
+    "figures/trace_RTOS-FP32-L75-R02.png": "47da8f866279a12841db0edf2a9dea7a706cfd1832849c48f02a5979aff3371b",
+    "figures/trace_RTOS-FP32-L75-R02.svg": "a5230a0060796990e89ff623baf3b7e80f01c869b435f5180f1df1a0bef34abf",
+    "figures/trace_RTOS-FP32-L75-R03.png": "d2c7058e8247ef301513df5330dbf20bf0b235f70942b92bc5fcaf2464a8e2fd",
+    "figures/trace_RTOS-FP32-L75-R03.svg": "de463646d02cd5a260a3e733a1751d1c7b76f9fd63ae60ff04e22364c33c22f0",
+    "figures/trace_RTOS-INT8-L00-R01.png": "5ea28d1bc95629eb470922febabcdf486e0fb27e1eef69ebbd8bca26d2d9d1fa",
+    "figures/trace_RTOS-INT8-L00-R01.svg": "c05a5de193d10544b1b110b6e8d4c71bc3cf57a67292a8f1ae56fabd9e30a4d8",
+    "figures/trace_RTOS-INT8-L00-R02.png": "8899f36bd7b93a0165c9ca5156a942607d7302d22895270119e9a48ce78ef056",
+    "figures/trace_RTOS-INT8-L00-R02.svg": "60487887448ba9749cf6ef0ab3ccd351bb65367c7e264ab339c413ffe3689452",
+    "figures/trace_RTOS-INT8-L00-R03.png": "22a58f5a7718b34e396e1919df7a1b1919b979071565eab7b4146137c62dc5d1",
+    "figures/trace_RTOS-INT8-L00-R03.svg": "86eee26969a48b02cb18a55fa0fdfb8d82ee312cdeae67870a8656c37f628c7f",
+    "figures/trace_RTOS-INT8-L25-R01.png": "52f9aa6f10d3f432bc14eae47d29e2bf31916f9f8dc05825faa4791f064d14c8",
+    "figures/trace_RTOS-INT8-L25-R01.svg": "e22741ca653e0ad3312e8896e68686a13b399fb92aa18f0c524bf8f2b0fb6df2",
+    "figures/trace_RTOS-INT8-L25-R02.png": "587a92a6e014a0ba3c0968043101c47376d6edcbb7d0f457a275909783cc6991",
+    "figures/trace_RTOS-INT8-L25-R02.svg": "bb9d28b86b802bc940cd0c82026955f95264263aff41c47577af08e12bf31416",
+    "figures/trace_RTOS-INT8-L25-R03.png": "c76eae2d33e98d84a8cd18fb0c779cea0110a7b10981a6afd7007f52fd772cd8",
+    "figures/trace_RTOS-INT8-L25-R03.svg": "deaf410bc5bc35f102380efa25041f72b721f465edbcbc351cd3fe2e533523ed",
+    "figures/trace_RTOS-INT8-L50-R01.png": "3f26397c34e584059d954269876390acdd09ec1a07230c7d92eca7b21f0f4900",
+    "figures/trace_RTOS-INT8-L50-R01.svg": "7e0b946b35f11cd408bb251871e6bb325036e8fc3ae5a5a831fdb9a0064523ac",
+    "figures/trace_RTOS-INT8-L50-R02.png": "f523bab73719a07747c63fc742ed0c225a6e1b789b8f90d03994852239f4396b",
+    "figures/trace_RTOS-INT8-L50-R02.svg": "a472e4a935486aa7c7ef7e31e1c9e699409b81cab86d9224729a79534d0a5fb8",
+    "figures/trace_RTOS-INT8-L50-R03.png": "23413e0670a5d081d6e6856390eb40c524e4c8bce86879aa2868b8f016861441",
+    "figures/trace_RTOS-INT8-L50-R03.svg": "7c4b71a86dcb2a8e964ae62df541427a5a129e157dc2673432db7db526c17d42",
+    "figures/trace_RTOS-INT8-L75-R01.png": "c3b3afea04fbd21b74653ec1dd7d80693734887b1b3099f1068f4780f6699af5",
+    "figures/trace_RTOS-INT8-L75-R01.svg": "f56d5e68f12b1af7844450b76a6a87d05450fdfb65f5577c5324347e386d5031",
+    "figures/trace_RTOS-INT8-L75-R02.png": "c1ca5415834db056cef199a96c26916b6f94fcc93cc6bb9fe7acc90954b27658",
+    "figures/trace_RTOS-INT8-L75-R02.svg": "d9750fe9b263b8da95f00221dde41c0515c785b8b0da5d6ef58f0402e2ae34e6",
+    "figures/trace_RTOS-INT8-L75-R03.png": "9811ab4a0119191bb87cf98e84c0a565bad4fd9927d9a3b598e738494685c52c",
+    "figures/trace_RTOS-INT8-L75-R03.svg": "dc4ce74ef1250465978a1a6bf148cb6acb9ad0d3dabcc353fc08272d0c9a6e74",
+    "model_comparison.csv": "42fa67e128b553762bbbf2781c8043b713edf0df5f5908beca6d030757905331",
+    "report_tables.md": "c2ce00bf858189f5f1300cfac66e7ff219d098dbe6b40a9a5a58e345da234f1c",
+    "run_statistics.csv": "7bad4b5663cdd7c908f40dc3d244537f9fe601cb11502df0888d711e2a0e5ff2",
+    "hardware_integrity_audit.json": "259601697fb36f47f04d38cbe6c126c8c32c97316f931dd58ddd1d27dc5f6c86"
+  },
+  "finalizer_sha256": "12d975c283eb3364b4517dd873b512de4a05cf9330542fac54f5e65e7fd5094a",
+  "ram_importer_sha256": "0b9f275cadad113484ed12718486cb142f783ac258d832beca653438d8d32cc0"
+}

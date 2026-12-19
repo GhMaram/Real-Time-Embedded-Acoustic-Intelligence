@@ -1,0 +1,9 @@
+condition,model,received_runs,planned_runs
+RTOS 0% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,fp32,3,3
+RTOS 25% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,fp32,3,3
+RTOS 50% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,fp32,3,3
+RTOS 75% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,fp32,3,3
+RTOS 0% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,int8,3,3
+RTOS 25% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,int8,3,3
+RTOS 50% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,int8,3,3
+RTOS 75% | 25 MHz | 100 ms D | 1000 ms T | H3 | n=50,int8,3,3
