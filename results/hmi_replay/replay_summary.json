@@ -1,0 +1,29 @@
+{
+  "mode": "recorded hardware telemetry replay; not continuous live monitoring",
+  "capture_sha256": "266ea04d1e2052b25c48f3ca6ee0ec53e9f110b05526ece398f586e24054b22a",
+  "capture_bytes": 25648,
+  "metadata": [
+    1094926905,
+    50,
+    50,
+    25000000,
+    1000,
+    100,
+    50,
+    1,
+    50,
+    0,
+    0,
+    50
+  ],
+  "model": "int8",
+  "load_pct": 50,
+  "clock_hz": 25000000,
+  "period_ms": 1000,
+  "deadline_ms": 100,
+  "valid_records": 50,
+  "missing_cpu": 1,
+  "misses": 0,
+  "mock": false,
+  "note": "CPU null/missing shown as -- and skipped in CPU history. History x-axis is available-sample index."
+}
