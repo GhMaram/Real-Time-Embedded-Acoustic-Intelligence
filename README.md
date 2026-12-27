@@ -2,7 +2,6 @@
 
 **Real-Time and Resource-Aware Embedded Acoustic Intelligence**
 
-![Status](https://img.shields.io/badge/Status-Going%20on-A4E4AE?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-STM32F407-3478CD?style=flat-square)
 ![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-9BD7FA?style=flat-square)
 ![TinyML](https://img.shields.io/badge/TinyML-FP32%20%7C%20INT8-F6D873?style=flat-square)
@@ -196,6 +195,12 @@ The observed deadline outcomes apply to this experiment. They do not establish a
 **Dataset.** The development dataset is distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Raw recordings are excluded from this repository.
 
 **Software.** Refer to the repository's license file, where provided, for original project code. Third-party libraries, vendor runtimes and generated components retain their respective terms. The dataset license applies separately.
+
+## 13. Scientific Research Report
+
+The complete scientific report presents the research methodology, system implementation, FreeRTOS architecture, FP32 vs INT8 comparison, experimental evaluation, and real-time performance analysis.
+
+📄 **[Read the Full AcousticSense RT Scientific Report](docs/AcousticSense_RT_Research_Report.pdf)**
 
 ---
 
