@@ -3,7 +3,7 @@
 **Real-Time and Resource-Aware Embedded Acoustic Intelligence**
 
 ![Platform](https://img.shields.io/badge/Platform-STM32F407-3478CD?style=flat-square)
-![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-9BD7FA?style=flat-square)
+![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-21D86A?style=flat-square)
 ![TinyML](https://img.shields.io/badge/TinyML-FP32%20%7C%20INT8-F6D873?style=flat-square)
 ![HMI](https://img.shields.io/badge/HMI-TouchGFX-F0AFCA?style=flat-square)
 ![Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20Python-CBB5F4?style=flat-square)
